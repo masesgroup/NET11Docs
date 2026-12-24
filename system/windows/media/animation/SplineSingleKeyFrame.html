@@ -229,26 +229,26 @@ extends <a href="../../../../system/windows/media/animation/SingleKeyFrame.html"
 </td>
 </tr>
 <tr class="rowColor">
-<td class="colOne"><code><span class="memberNameLink"><a href="../../../../system/windows/media/animation/SplineSingleKeyFrame.html#SplineSingleKeyFrame-java.lang.Object-">SplineSingleKeyFrame</a></span>(java.lang.Object&nbsp;instance)</code>
-<div class="block">Internal constructor.</div>
-</td>
-</tr>
-<tr class="altColor">
-<td class="colOne"><code><span class="memberNameLink"><a href="../../../../system/windows/media/animation/SplineSingleKeyFrame.html#SplineSingleKeyFrame-system.Single-">SplineSingleKeyFrame</a></span>(<a href="../../../../system/Single.html" title="class in system">Single</a>&nbsp;value)</code>
+<td class="colOne"><code><span class="memberNameLink"><a href="../../../../system/windows/media/animation/SplineSingleKeyFrame.html#SplineSingleKeyFrame-float-">SplineSingleKeyFrame</a></span>(float&nbsp;value)</code>
 <div class="block">Initializes a new instance by invoking the .NET constructor.</div>
 </td>
 </tr>
-<tr class="rowColor">
-<td class="colOne"><code><span class="memberNameLink"><a href="../../../../system/windows/media/animation/SplineSingleKeyFrame.html#SplineSingleKeyFrame-system.Single-system.windows.media.animation.KeyTime-">SplineSingleKeyFrame</a></span>(<a href="../../../../system/Single.html" title="class in system">Single</a>&nbsp;value,
+<tr class="altColor">
+<td class="colOne"><code><span class="memberNameLink"><a href="../../../../system/windows/media/animation/SplineSingleKeyFrame.html#SplineSingleKeyFrame-float-system.windows.media.animation.KeyTime-">SplineSingleKeyFrame</a></span>(float&nbsp;value,
                     <a href="../../../../system/windows/media/animation/KeyTime.html" title="class in system.windows.media.animation">KeyTime</a>&nbsp;keyTime)</code>
 <div class="block">Initializes a new instance by invoking the .NET constructor.</div>
 </td>
 </tr>
-<tr class="altColor">
-<td class="colOne"><code><span class="memberNameLink"><a href="../../../../system/windows/media/animation/SplineSingleKeyFrame.html#SplineSingleKeyFrame-system.Single-system.windows.media.animation.KeyTime-system.windows.media.animation.KeySpline-">SplineSingleKeyFrame</a></span>(<a href="../../../../system/Single.html" title="class in system">Single</a>&nbsp;value,
+<tr class="rowColor">
+<td class="colOne"><code><span class="memberNameLink"><a href="../../../../system/windows/media/animation/SplineSingleKeyFrame.html#SplineSingleKeyFrame-float-system.windows.media.animation.KeyTime-system.windows.media.animation.KeySpline-">SplineSingleKeyFrame</a></span>(float&nbsp;value,
                     <a href="../../../../system/windows/media/animation/KeyTime.html" title="class in system.windows.media.animation">KeyTime</a>&nbsp;keyTime,
                     <a href="../../../../system/windows/media/animation/KeySpline.html" title="class in system.windows.media.animation">KeySpline</a>&nbsp;keySpline)</code>
 <div class="block">Initializes a new instance by invoking the .NET constructor.</div>
+</td>
+</tr>
+<tr class="altColor">
+<td class="colOne"><code><span class="memberNameLink"><a href="../../../../system/windows/media/animation/SplineSingleKeyFrame.html#SplineSingleKeyFrame-java.lang.Object-">SplineSingleKeyFrame</a></span>(java.lang.Object&nbsp;instance)</code>
+<div class="block">Internal constructor.</div>
 </td>
 </tr>
 </table>
@@ -326,7 +326,7 @@ extends <a href="../../../../system/windows/media/animation/SingleKeyFrame.html"
 <!--   -->
 </a>
 <h3>Methods inherited from class&nbsp;system.windows.media.animation.<a href="../../../../system/windows/media/animation/SingleKeyFrame.html" title="class in system.windows.media.animation">SingleKeyFrame</a></h3>
-<code><a href="../../../../system/windows/media/animation/SingleKeyFrame.html#getKeyTime--">getKeyTime</a>, <a href="../../../../system/windows/media/animation/SingleKeyFrame.html#getValue--">getValue</a>, <a href="../../../../system/windows/media/animation/SingleKeyFrame.html#InterpolateValue-system.Single-double-">InterpolateValue</a>, <a href="../../../../system/windows/media/animation/SingleKeyFrame.html#setKeyTime-system.windows.media.animation.KeyTime-">setKeyTime</a>, <a href="../../../../system/windows/media/animation/SingleKeyFrame.html#setValue-system.Single-">setValue</a></code></li>
+<code><a href="../../../../system/windows/media/animation/SingleKeyFrame.html#getKeyTime--">getKeyTime</a>, <a href="../../../../system/windows/media/animation/SingleKeyFrame.html#getValue--">getValue</a>, <a href="../../../../system/windows/media/animation/SingleKeyFrame.html#InterpolateValue-float-double-">InterpolateValue</a>, <a href="../../../../system/windows/media/animation/SingleKeyFrame.html#setKeyTime-system.windows.media.animation.KeyTime-">setKeyTime</a>, <a href="../../../../system/windows/media/animation/SingleKeyFrame.html#setValue-float-">setValue</a></code></li>
 </ul>
 <ul class="blockList">
 <li class="blockList"><a name="methods.inherited.from.class.system.windows.Freezable">
@@ -468,30 +468,13 @@ extends <a href="../../../../system/windows/media/animation/SingleKeyFrame.html"
 </dl>
 </li>
 </ul>
-<a name="SplineSingleKeyFrame-java.lang.Object-">
+<a name="SplineSingleKeyFrame-float-">
 <!--   -->
 </a>
 <ul class="blockList">
 <li class="blockList">
 <h4>SplineSingleKeyFrame</h4>
-<pre>public&nbsp;SplineSingleKeyFrame(java.lang.Object&nbsp;instance)
-                     throws java.lang.Throwable</pre>
-<div class="block">Internal constructor. Use with caution</div>
-<dl>
-<dt><span class="paramLabel">Parameters:</span></dt>
-<dd><code>instance</code> - the underlying bridge object: it must be a <code>JCObject</code></dd>
-<dt><span class="throwsLabel">Throws:</span></dt>
-<dd><code>java.lang.Throwable</code> - if <code>instance</code> is not a <code>JCObject</code></dd>
-</dl>
-</li>
-</ul>
-<a name="SplineSingleKeyFrame-system.Single-">
-<!--   -->
-</a>
-<ul class="blockList">
-<li class="blockList">
-<h4>SplineSingleKeyFrame</h4>
-<pre>public&nbsp;SplineSingleKeyFrame(<a href="../../../../system/Single.html" title="class in system">Single</a>&nbsp;value)
+<pre>public&nbsp;SplineSingleKeyFrame(float&nbsp;value)
                      throws java.lang.Throwable,
                             <a href="../../../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
                             <a href="../../../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a>,
@@ -505,7 +488,7 @@ extends <a href="../../../../system/windows/media/animation/SingleKeyFrame.html"
 <div class="block">Initializes a new instance by invoking the .NET constructor.</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
-<dd><code>value</code> - the argument of type <code>Single</code></dd>
+<dd><code>value</code> - the argument of type <code>float</code></dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
 <dd><code>java.lang.Throwable</code> - if the .NET constructor fails</dd>
 <dd><code><a href="../../../../system/ArgumentException.html" title="class in system">ArgumentException</a></code> - if the .NET member raises it</dd>
@@ -522,13 +505,13 @@ extends <a href="../../../../system/windows/media/animation/SingleKeyFrame.html"
 </dl>
 </li>
 </ul>
-<a name="SplineSingleKeyFrame-system.Single-system.windows.media.animation.KeyTime-">
+<a name="SplineSingleKeyFrame-float-system.windows.media.animation.KeyTime-">
 <!--   -->
 </a>
 <ul class="blockList">
 <li class="blockList">
 <h4>SplineSingleKeyFrame</h4>
-<pre>public&nbsp;SplineSingleKeyFrame(<a href="../../../../system/Single.html" title="class in system">Single</a>&nbsp;value,
+<pre>public&nbsp;SplineSingleKeyFrame(float&nbsp;value,
                             <a href="../../../../system/windows/media/animation/KeyTime.html" title="class in system.windows.media.animation">KeyTime</a>&nbsp;keyTime)
                      throws java.lang.Throwable,
                             <a href="../../../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
@@ -543,7 +526,7 @@ extends <a href="../../../../system/windows/media/animation/SingleKeyFrame.html"
 <div class="block">Initializes a new instance by invoking the .NET constructor.</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
-<dd><code>value</code> - the argument of type <code>Single</code></dd>
+<dd><code>value</code> - the argument of type <code>float</code></dd>
 <dd><code>keyTime</code> - the argument of type <code>KeyTime</code></dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
 <dd><code>java.lang.Throwable</code> - if the .NET constructor fails</dd>
@@ -561,13 +544,13 @@ extends <a href="../../../../system/windows/media/animation/SingleKeyFrame.html"
 </dl>
 </li>
 </ul>
-<a name="SplineSingleKeyFrame-system.Single-system.windows.media.animation.KeyTime-system.windows.media.animation.KeySpline-">
+<a name="SplineSingleKeyFrame-float-system.windows.media.animation.KeyTime-system.windows.media.animation.KeySpline-">
 <!--   -->
 </a>
-<ul class="blockListLast">
+<ul class="blockList">
 <li class="blockList">
 <h4>SplineSingleKeyFrame</h4>
-<pre>public&nbsp;SplineSingleKeyFrame(<a href="../../../../system/Single.html" title="class in system">Single</a>&nbsp;value,
+<pre>public&nbsp;SplineSingleKeyFrame(float&nbsp;value,
                             <a href="../../../../system/windows/media/animation/KeyTime.html" title="class in system.windows.media.animation">KeyTime</a>&nbsp;keyTime,
                             <a href="../../../../system/windows/media/animation/KeySpline.html" title="class in system.windows.media.animation">KeySpline</a>&nbsp;keySpline)
                      throws java.lang.Throwable,
@@ -583,7 +566,7 @@ extends <a href="../../../../system/windows/media/animation/SingleKeyFrame.html"
 <div class="block">Initializes a new instance by invoking the .NET constructor.</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
-<dd><code>value</code> - the argument of type <code>Single</code></dd>
+<dd><code>value</code> - the argument of type <code>float</code></dd>
 <dd><code>keyTime</code> - the argument of type <code>KeyTime</code></dd>
 <dd><code>keySpline</code> - the argument of type <code>KeySpline</code></dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
@@ -599,6 +582,23 @@ extends <a href="../../../../system/windows/media/animation/SingleKeyFrame.html"
 <dd><code><a href="../../../../system/OutOfMemoryException.html" title="class in system">OutOfMemoryException</a></code> - if the .NET member raises it</dd>
 <dt><span class="seeLabel">See Also:</span></dt>
 <dd><a href="https://learn.microsoft.com/dotnet/api/System.Windows.Media.Animation.SplineSingleKeyFrame.-ctor" target="_top">.NET documentation</a></dd>
+</dl>
+</li>
+</ul>
+<a name="SplineSingleKeyFrame-java.lang.Object-">
+<!--   -->
+</a>
+<ul class="blockListLast">
+<li class="blockList">
+<h4>SplineSingleKeyFrame</h4>
+<pre>public&nbsp;SplineSingleKeyFrame(java.lang.Object&nbsp;instance)
+                     throws java.lang.Throwable</pre>
+<div class="block">Internal constructor. Use with caution</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>instance</code> - the underlying bridge object: it must be a <code>JCObject</code></dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code>java.lang.Throwable</code> - if <code>instance</code> is not a <code>JCObject</code></dd>
 </dl>
 </li>
 </ul>

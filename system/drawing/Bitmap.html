@@ -344,11 +344,11 @@ extends <a href="../../system/drawing/Image.html" title="class in system.drawing
 </tr>
 <tr id="i5" class="rowColor">
 <td class="colFirst"><code>void</code></td>
-<td class="colLast"><code><span class="memberNameLink"><a href="../../system/drawing/Bitmap.html#ConvertFormat-system.drawing.imaging.PixelFormat-system.drawing.imaging.DitherType-system.drawing.imaging.PaletteType-system.drawing.imaging.ColorPalette-system.Single-">ConvertFormat</a></span>(<a href="../../system/drawing/imaging/PixelFormat.html" title="class in system.drawing.imaging">PixelFormat</a>&nbsp;format,
+<td class="colLast"><code><span class="memberNameLink"><a href="../../system/drawing/Bitmap.html#ConvertFormat-system.drawing.imaging.PixelFormat-system.drawing.imaging.DitherType-system.drawing.imaging.PaletteType-system.drawing.imaging.ColorPalette-float-">ConvertFormat</a></span>(<a href="../../system/drawing/imaging/PixelFormat.html" title="class in system.drawing.imaging">PixelFormat</a>&nbsp;format,
              <a href="../../system/drawing/imaging/DitherType.html" title="class in system.drawing.imaging">DitherType</a>&nbsp;ditherType,
              <a href="../../system/drawing/imaging/PaletteType.html" title="class in system.drawing.imaging">PaletteType</a>&nbsp;paletteType,
              <a href="../../system/drawing/imaging/ColorPalette.html" title="class in system.drawing.imaging">ColorPalette</a>&nbsp;palette,
-             <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;alphaThresholdPercent)</code>
+             float&nbsp;alphaThresholdPercent)</code>
 <div class="block">Invokes the .NET member ConvertFormat.</div>
 </td>
 </tr>
@@ -434,8 +434,8 @@ extends <a href="../../system/drawing/Image.html" title="class in system.drawing
 </tr>
 <tr id="i18" class="altColor">
 <td class="colFirst"><code>void</code></td>
-<td class="colLast"><code><span class="memberNameLink"><a href="../../system/drawing/Bitmap.html#SetResolution-system.Single-system.Single-">SetResolution</a></span>(<a href="../../system/Single.html" title="class in system">Single</a>&nbsp;xDpi,
-             <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;yDpi)</code>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../system/drawing/Bitmap.html#SetResolution-float-float-">SetResolution</a></span>(float&nbsp;xDpi,
+             float&nbsp;yDpi)</code>
 <div class="block">Invokes the .NET member SetResolution.</div>
 </td>
 </tr>
@@ -1223,7 +1223,7 @@ extends <a href="../../system/drawing/Image.html" title="class in system.drawing
 </dl>
 </li>
 </ul>
-<a name="ConvertFormat-system.drawing.imaging.PixelFormat-system.drawing.imaging.DitherType-system.drawing.imaging.PaletteType-system.drawing.imaging.ColorPalette-system.Single-">
+<a name="ConvertFormat-system.drawing.imaging.PixelFormat-system.drawing.imaging.DitherType-system.drawing.imaging.PaletteType-system.drawing.imaging.ColorPalette-float-">
 <!--   -->
 </a>
 <ul class="blockList">
@@ -1233,7 +1233,7 @@ extends <a href="../../system/drawing/Image.html" title="class in system.drawing
                           <a href="../../system/drawing/imaging/DitherType.html" title="class in system.drawing.imaging">DitherType</a>&nbsp;ditherType,
                           <a href="../../system/drawing/imaging/PaletteType.html" title="class in system.drawing.imaging">PaletteType</a>&nbsp;paletteType,
                           <a href="../../system/drawing/imaging/ColorPalette.html" title="class in system.drawing.imaging">ColorPalette</a>&nbsp;palette,
-                          <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;alphaThresholdPercent)
+                          float&nbsp;alphaThresholdPercent)
                    throws java.lang.Throwable,
                           <a href="../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a>,
                           <a href="../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
@@ -1252,7 +1252,7 @@ extends <a href="../../system/drawing/Image.html" title="class in system.drawing
 <dd><code>ditherType</code> - the argument of type <code>DitherType</code></dd>
 <dd><code>paletteType</code> - the argument of type <code>PaletteType</code></dd>
 <dd><code>palette</code> - the argument of type <code>ColorPalette</code></dd>
-<dd><code>alphaThresholdPercent</code> - the argument of type <code>Single</code></dd>
+<dd><code>alphaThresholdPercent</code> - the argument of type <code>float</code></dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
 <dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
 <dd><code><a href="../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>
@@ -1620,14 +1620,14 @@ extends <a href="../../system/drawing/Image.html" title="class in system.drawing
 </dl>
 </li>
 </ul>
-<a name="SetResolution-system.Single-system.Single-">
+<a name="SetResolution-float-float-">
 <!--   -->
 </a>
 <ul class="blockList">
 <li class="blockList">
 <h4>SetResolution</h4>
-<pre>public&nbsp;void&nbsp;SetResolution(<a href="../../system/Single.html" title="class in system">Single</a>&nbsp;xDpi,
-                          <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;yDpi)
+<pre>public&nbsp;void&nbsp;SetResolution(float&nbsp;xDpi,
+                          float&nbsp;yDpi)
                    throws java.lang.Throwable,
                           <a href="../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a>,
                           <a href="../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
@@ -1642,8 +1642,8 @@ extends <a href="../../system/drawing/Image.html" title="class in system.drawing
 <div class="block">Invokes the .NET member SetResolution.</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
-<dd><code>xDpi</code> - the argument of type <code>Single</code></dd>
-<dd><code>yDpi</code> - the argument of type <code>Single</code></dd>
+<dd><code>xDpi</code> - the argument of type <code>float</code></dd>
+<dd><code>yDpi</code> - the argument of type <code>float</code></dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
 <dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
 <dd><code><a href="../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>

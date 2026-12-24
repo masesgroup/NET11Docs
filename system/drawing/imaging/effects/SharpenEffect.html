@@ -212,14 +212,14 @@ extends <a href="../../../../system/drawing/imaging/effects/Effect.html" title="
 <td class="colOne"><code><span class="memberNameLink"><a href="../../../../system/drawing/imaging/effects/SharpenEffect.html#SharpenEffect--">SharpenEffect</a></span>()</code>&nbsp;</td>
 </tr>
 <tr class="rowColor">
-<td class="colOne"><code><span class="memberNameLink"><a href="../../../../system/drawing/imaging/effects/SharpenEffect.html#SharpenEffect-java.lang.Object-">SharpenEffect</a></span>(java.lang.Object&nbsp;instance)</code>
-<div class="block">Internal constructor.</div>
+<td class="colOne"><code><span class="memberNameLink"><a href="../../../../system/drawing/imaging/effects/SharpenEffect.html#SharpenEffect-float-float-">SharpenEffect</a></span>(float&nbsp;radius,
+             float&nbsp;amount)</code>
+<div class="block">Initializes a new instance by invoking the .NET constructor.</div>
 </td>
 </tr>
 <tr class="altColor">
-<td class="colOne"><code><span class="memberNameLink"><a href="../../../../system/drawing/imaging/effects/SharpenEffect.html#SharpenEffect-system.Single-system.Single-">SharpenEffect</a></span>(<a href="../../../../system/Single.html" title="class in system">Single</a>&nbsp;radius,
-             <a href="../../../../system/Single.html" title="class in system">Single</a>&nbsp;amount)</code>
-<div class="block">Initializes a new instance by invoking the .NET constructor.</div>
+<td class="colOne"><code><span class="memberNameLink"><a href="../../../../system/drawing/imaging/effects/SharpenEffect.html#SharpenEffect-java.lang.Object-">SharpenEffect</a></span>(java.lang.Object&nbsp;instance)</code>
+<div class="block">Internal constructor.</div>
 </td>
 </tr>
 </table>
@@ -244,7 +244,7 @@ extends <a href="../../../../system/drawing/imaging/effects/Effect.html" title="
 </td>
 </tr>
 <tr id="i1" class="rowColor">
-<td class="colFirst"><code><a href="../../../../system/Single.html" title="class in system">Single</a></code></td>
+<td class="colFirst"><code>float</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../../system/drawing/imaging/effects/SharpenEffect.html#getAmount--">getAmount</a></span>()</code>
 <div class="block">Gets the value of the .NET property Amount.</div>
 </td>
@@ -280,7 +280,7 @@ extends <a href="../../../../system/drawing/imaging/effects/Effect.html" title="
 </td>
 </tr>
 <tr id="i7" class="rowColor">
-<td class="colFirst"><code><a href="../../../../system/Single.html" title="class in system">Single</a></code></td>
+<td class="colFirst"><code>float</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../../system/drawing/imaging/effects/SharpenEffect.html#getRadius--">getRadius</a></span>()</code>
 <div class="block">Gets the value of the .NET property Radius.</div>
 </td>
@@ -401,31 +401,14 @@ extends <a href="../../../../system/drawing/imaging/effects/Effect.html" title="
 </dl>
 </li>
 </ul>
-<a name="SharpenEffect-java.lang.Object-">
+<a name="SharpenEffect-float-float-">
 <!--   -->
 </a>
 <ul class="blockList">
 <li class="blockList">
 <h4>SharpenEffect</h4>
-<pre>public&nbsp;SharpenEffect(java.lang.Object&nbsp;instance)
-              throws java.lang.Throwable</pre>
-<div class="block">Internal constructor. Use with caution</div>
-<dl>
-<dt><span class="paramLabel">Parameters:</span></dt>
-<dd><code>instance</code> - the underlying bridge object: it must be a <code>JCObject</code></dd>
-<dt><span class="throwsLabel">Throws:</span></dt>
-<dd><code>java.lang.Throwable</code> - if <code>instance</code> is not a <code>JCObject</code></dd>
-</dl>
-</li>
-</ul>
-<a name="SharpenEffect-system.Single-system.Single-">
-<!--   -->
-</a>
-<ul class="blockListLast">
-<li class="blockList">
-<h4>SharpenEffect</h4>
-<pre>public&nbsp;SharpenEffect(<a href="../../../../system/Single.html" title="class in system">Single</a>&nbsp;radius,
-                     <a href="../../../../system/Single.html" title="class in system">Single</a>&nbsp;amount)
+<pre>public&nbsp;SharpenEffect(float&nbsp;radius,
+                     float&nbsp;amount)
               throws java.lang.Throwable,
                      <a href="../../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a>,
                      <a href="../../../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
@@ -438,8 +421,8 @@ extends <a href="../../../../system/drawing/imaging/effects/Effect.html" title="
 <div class="block">Initializes a new instance by invoking the .NET constructor.</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
-<dd><code>radius</code> - the argument of type <code>Single</code></dd>
-<dd><code>amount</code> - the argument of type <code>Single</code></dd>
+<dd><code>radius</code> - the argument of type <code>float</code></dd>
+<dd><code>amount</code> - the argument of type <code>float</code></dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
 <dd><code>java.lang.Throwable</code> - if the .NET constructor fails</dd>
 <dd><code><a href="../../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>
@@ -452,6 +435,23 @@ extends <a href="../../../../system/drawing/imaging/effects/Effect.html" title="
 <dd><code><a href="../../../../system/FormatException.html" title="class in system">FormatException</a></code> - if the .NET member raises it</dd>
 <dt><span class="seeLabel">See Also:</span></dt>
 <dd><a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Imaging.Effects.SharpenEffect.-ctor" target="_top">.NET documentation</a></dd>
+</dl>
+</li>
+</ul>
+<a name="SharpenEffect-java.lang.Object-">
+<!--   -->
+</a>
+<ul class="blockListLast">
+<li class="blockList">
+<h4>SharpenEffect</h4>
+<pre>public&nbsp;SharpenEffect(java.lang.Object&nbsp;instance)
+              throws java.lang.Throwable</pre>
+<div class="block">Internal constructor. Use with caution</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>instance</code> - the underlying bridge object: it must be a <code>JCObject</code></dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code>java.lang.Throwable</code> - if <code>instance</code> is not a <code>JCObject</code></dd>
 </dl>
 </li>
 </ul>
@@ -488,8 +488,8 @@ extends <a href="../../../../system/drawing/imaging/effects/Effect.html" title="
 <ul class="blockList">
 <li class="blockList">
 <h4>getAmount</h4>
-<pre>public&nbsp;<a href="../../../../system/Single.html" title="class in system">Single</a>&nbsp;getAmount()
-                 throws java.lang.Throwable</pre>
+<pre>public&nbsp;float&nbsp;getAmount()
+                throws java.lang.Throwable</pre>
 <div class="block">Gets the value of the .NET property Amount.</div>
 <dl>
 <dt><span class="returnLabel">Returns:</span></dt>
@@ -602,8 +602,8 @@ extends <a href="../../../../system/drawing/imaging/effects/Effect.html" title="
 <ul class="blockList">
 <li class="blockList">
 <h4>getRadius</h4>
-<pre>public&nbsp;<a href="../../../../system/Single.html" title="class in system">Single</a>&nbsp;getRadius()
-                 throws java.lang.Throwable</pre>
+<pre>public&nbsp;float&nbsp;getRadius()
+                throws java.lang.Throwable</pre>
 <div class="block">Gets the value of the .NET property Radius.</div>
 <dl>
 <dt><span class="returnLabel">Returns:</span></dt>

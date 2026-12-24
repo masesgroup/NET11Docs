@@ -212,14 +212,14 @@ extends <a href="../../../../system/drawing/imaging/effects/Effect.html" title="
 <td class="colOne"><code><span class="memberNameLink"><a href="../../../../system/drawing/imaging/effects/BlurEffect.html#BlurEffect--">BlurEffect</a></span>()</code>&nbsp;</td>
 </tr>
 <tr class="rowColor">
-<td class="colOne"><code><span class="memberNameLink"><a href="../../../../system/drawing/imaging/effects/BlurEffect.html#BlurEffect-java.lang.Object-">BlurEffect</a></span>(java.lang.Object&nbsp;instance)</code>
-<div class="block">Internal constructor.</div>
+<td class="colOne"><code><span class="memberNameLink"><a href="../../../../system/drawing/imaging/effects/BlurEffect.html#BlurEffect-float-boolean-">BlurEffect</a></span>(float&nbsp;radius,
+          boolean&nbsp;expandEdge)</code>
+<div class="block">Initializes a new instance by invoking the .NET constructor.</div>
 </td>
 </tr>
 <tr class="altColor">
-<td class="colOne"><code><span class="memberNameLink"><a href="../../../../system/drawing/imaging/effects/BlurEffect.html#BlurEffect-system.Single-boolean-">BlurEffect</a></span>(<a href="../../../../system/Single.html" title="class in system">Single</a>&nbsp;radius,
-          boolean&nbsp;expandEdge)</code>
-<div class="block">Initializes a new instance by invoking the .NET constructor.</div>
+<td class="colOne"><code><span class="memberNameLink"><a href="../../../../system/drawing/imaging/effects/BlurEffect.html#BlurEffect-java.lang.Object-">BlurEffect</a></span>(java.lang.Object&nbsp;instance)</code>
+<div class="block">Internal constructor.</div>
 </td>
 </tr>
 </table>
@@ -280,7 +280,7 @@ extends <a href="../../../../system/drawing/imaging/effects/Effect.html" title="
 </td>
 </tr>
 <tr id="i7" class="rowColor">
-<td class="colFirst"><code><a href="../../../../system/Single.html" title="class in system">Single</a></code></td>
+<td class="colFirst"><code>float</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../../system/drawing/imaging/effects/BlurEffect.html#getRadius--">getRadius</a></span>()</code>
 <div class="block">Gets the value of the .NET property Radius.</div>
 </td>
@@ -401,30 +401,13 @@ extends <a href="../../../../system/drawing/imaging/effects/Effect.html" title="
 </dl>
 </li>
 </ul>
-<a name="BlurEffect-java.lang.Object-">
+<a name="BlurEffect-float-boolean-">
 <!--   -->
 </a>
 <ul class="blockList">
 <li class="blockList">
 <h4>BlurEffect</h4>
-<pre>public&nbsp;BlurEffect(java.lang.Object&nbsp;instance)
-           throws java.lang.Throwable</pre>
-<div class="block">Internal constructor. Use with caution</div>
-<dl>
-<dt><span class="paramLabel">Parameters:</span></dt>
-<dd><code>instance</code> - the underlying bridge object: it must be a <code>JCObject</code></dd>
-<dt><span class="throwsLabel">Throws:</span></dt>
-<dd><code>java.lang.Throwable</code> - if <code>instance</code> is not a <code>JCObject</code></dd>
-</dl>
-</li>
-</ul>
-<a name="BlurEffect-system.Single-boolean-">
-<!--   -->
-</a>
-<ul class="blockListLast">
-<li class="blockList">
-<h4>BlurEffect</h4>
-<pre>public&nbsp;BlurEffect(<a href="../../../../system/Single.html" title="class in system">Single</a>&nbsp;radius,
+<pre>public&nbsp;BlurEffect(float&nbsp;radius,
                   boolean&nbsp;expandEdge)
            throws java.lang.Throwable,
                   <a href="../../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a>,
@@ -438,7 +421,7 @@ extends <a href="../../../../system/drawing/imaging/effects/Effect.html" title="
 <div class="block">Initializes a new instance by invoking the .NET constructor.</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
-<dd><code>radius</code> - the argument of type <code>Single</code></dd>
+<dd><code>radius</code> - the argument of type <code>float</code></dd>
 <dd><code>expandEdge</code> - the argument of type <code>boolean</code></dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
 <dd><code>java.lang.Throwable</code> - if the .NET constructor fails</dd>
@@ -452,6 +435,23 @@ extends <a href="../../../../system/drawing/imaging/effects/Effect.html" title="
 <dd><code><a href="../../../../system/FormatException.html" title="class in system">FormatException</a></code> - if the .NET member raises it</dd>
 <dt><span class="seeLabel">See Also:</span></dt>
 <dd><a href="https://learn.microsoft.com/dotnet/api/System.Drawing.Imaging.Effects.BlurEffect.-ctor" target="_top">.NET documentation</a></dd>
+</dl>
+</li>
+</ul>
+<a name="BlurEffect-java.lang.Object-">
+<!--   -->
+</a>
+<ul class="blockListLast">
+<li class="blockList">
+<h4>BlurEffect</h4>
+<pre>public&nbsp;BlurEffect(java.lang.Object&nbsp;instance)
+           throws java.lang.Throwable</pre>
+<div class="block">Internal constructor. Use with caution</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>instance</code> - the underlying bridge object: it must be a <code>JCObject</code></dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code>java.lang.Throwable</code> - if <code>instance</code> is not a <code>JCObject</code></dd>
 </dl>
 </li>
 </ul>
@@ -602,8 +602,8 @@ extends <a href="../../../../system/drawing/imaging/effects/Effect.html" title="
 <ul class="blockList">
 <li class="blockList">
 <h4>getRadius</h4>
-<pre>public&nbsp;<a href="../../../../system/Single.html" title="class in system">Single</a>&nbsp;getRadius()
-                 throws java.lang.Throwable</pre>
+<pre>public&nbsp;float&nbsp;getRadius()
+                throws java.lang.Throwable</pre>
 <div class="block">Gets the value of the .NET property Radius.</div>
 <dl>
 <dt><span class="returnLabel">Returns:</span></dt>

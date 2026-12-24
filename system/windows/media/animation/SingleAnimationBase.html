@@ -273,17 +273,17 @@ extends <a href="../../../../system/windows/media/animation/AnimationTimeline.ht
 </td>
 </tr>
 <tr id="i2" class="altColor">
-<td class="colFirst"><code><a href="../../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a></code></td>
-<td class="colLast"><code><span class="memberNameLink"><a href="../../../../system/windows/media/animation/SingleAnimationBase.html#GetCurrentValue-org.mases.jcobridge.netreflection.NetObject-org.mases.jcobridge.netreflection.NetObject-system.windows.media.animation.AnimationClock-">GetCurrentValue</a></span>(<a href="../../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;defaultOriginValue,
-               <a href="../../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;defaultDestinationValue,
+<td class="colFirst"><code>float</code></td>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../../../system/windows/media/animation/SingleAnimationBase.html#GetCurrentValue-float-float-system.windows.media.animation.AnimationClock-">GetCurrentValue</a></span>(float&nbsp;defaultOriginValue,
+               float&nbsp;defaultDestinationValue,
                <a href="../../../../system/windows/media/animation/AnimationClock.html" title="class in system.windows.media.animation">AnimationClock</a>&nbsp;animationClock)</code>
 <div class="block">Invokes the .NET member GetCurrentValue.</div>
 </td>
 </tr>
 <tr id="i3" class="rowColor">
-<td class="colFirst"><code><a href="../../../../system/Single.html" title="class in system">Single</a></code></td>
-<td class="colLast"><code><span class="memberNameLink"><a href="../../../../system/windows/media/animation/SingleAnimationBase.html#GetCurrentValue-system.Single-system.Single-system.windows.media.animation.AnimationClock-">GetCurrentValue</a></span>(<a href="../../../../system/Single.html" title="class in system">Single</a>&nbsp;defaultOriginValue,
-               <a href="../../../../system/Single.html" title="class in system">Single</a>&nbsp;defaultDestinationValue,
+<td class="colFirst"><code><a href="../../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a></code></td>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../../../system/windows/media/animation/SingleAnimationBase.html#GetCurrentValue-org.mases.jcobridge.netreflection.NetObject-org.mases.jcobridge.netreflection.NetObject-system.windows.media.animation.AnimationClock-">GetCurrentValue</a></span>(<a href="../../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;defaultOriginValue,
+               <a href="../../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;defaultDestinationValue,
                <a href="../../../../system/windows/media/animation/AnimationClock.html" title="class in system.windows.media.animation">AnimationClock</a>&nbsp;animationClock)</code>
 <div class="block">Invokes the .NET member GetCurrentValue.</div>
 </td>
@@ -540,6 +540,37 @@ extends <a href="../../../../system/windows/media/animation/AnimationTimeline.ht
 </dl>
 </li>
 </ul>
+<a name="GetCurrentValue-float-float-system.windows.media.animation.AnimationClock-">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>GetCurrentValue</h4>
+<pre>public&nbsp;float&nbsp;GetCurrentValue(float&nbsp;defaultOriginValue,
+                             float&nbsp;defaultDestinationValue,
+                             <a href="../../../../system/windows/media/animation/AnimationClock.html" title="class in system.windows.media.animation">AnimationClock</a>&nbsp;animationClock)
+                      throws java.lang.Throwable,
+                             <a href="../../../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a>,
+                             <a href="../../../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
+                             <a href="../../../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a></pre>
+<div class="block">Invokes the .NET member GetCurrentValue.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>defaultOriginValue</code> - the argument of type <code>float</code></dd>
+<dd><code>defaultDestinationValue</code> - the argument of type <code>float</code></dd>
+<dd><code>animationClock</code> - the argument of type <code>AnimationClock</code></dd>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>the value returned by the .NET member</dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
+<dd><code><a href="../../../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../../system/ArgumentException.html" title="class in system">ArgumentException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a></code> - if the .NET member raises it</dd>
+<dt><span class="seeLabel">See Also:</span></dt>
+<dd><a href="https://learn.microsoft.com/dotnet/api/System.Windows.Media.Animation.SingleAnimationBase.GetCurrentValue" target="_top">.NET documentation</a></dd>
+</dl>
+</li>
+</ul>
 <a name="GetCurrentValue-org.mases.jcobridge.netreflection.NetObject-org.mases.jcobridge.netreflection.NetObject-system.windows.media.animation.AnimationClock-">
 <!--   -->
 </a>
@@ -576,37 +607,6 @@ extends <a href="../../../../system/windows/media/animation/AnimationTimeline.ht
 <dd><code><a href="../../../../system/ObjectDisposedException.html" title="class in system">ObjectDisposedException</a></code> - if the .NET member raises it</dd>
 <dd><code><a href="../../../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a></code> - if the .NET member raises it</dd>
 <dd><code><a href="../../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>
-<dt><span class="seeLabel">See Also:</span></dt>
-<dd><a href="https://learn.microsoft.com/dotnet/api/System.Windows.Media.Animation.SingleAnimationBase.GetCurrentValue" target="_top">.NET documentation</a></dd>
-</dl>
-</li>
-</ul>
-<a name="GetCurrentValue-system.Single-system.Single-system.windows.media.animation.AnimationClock-">
-<!--   -->
-</a>
-<ul class="blockList">
-<li class="blockList">
-<h4>GetCurrentValue</h4>
-<pre>public&nbsp;<a href="../../../../system/Single.html" title="class in system">Single</a>&nbsp;GetCurrentValue(<a href="../../../../system/Single.html" title="class in system">Single</a>&nbsp;defaultOriginValue,
-                              <a href="../../../../system/Single.html" title="class in system">Single</a>&nbsp;defaultDestinationValue,
-                              <a href="../../../../system/windows/media/animation/AnimationClock.html" title="class in system.windows.media.animation">AnimationClock</a>&nbsp;animationClock)
-                       throws java.lang.Throwable,
-                              <a href="../../../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a>,
-                              <a href="../../../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
-                              <a href="../../../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a></pre>
-<div class="block">Invokes the .NET member GetCurrentValue.</div>
-<dl>
-<dt><span class="paramLabel">Parameters:</span></dt>
-<dd><code>defaultOriginValue</code> - the argument of type <code>Single</code></dd>
-<dd><code>defaultDestinationValue</code> - the argument of type <code>Single</code></dd>
-<dd><code>animationClock</code> - the argument of type <code>AnimationClock</code></dd>
-<dt><span class="returnLabel">Returns:</span></dt>
-<dd>the value returned by the .NET member</dd>
-<dt><span class="throwsLabel">Throws:</span></dt>
-<dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
-<dd><code><a href="../../../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a></code> - if the .NET member raises it</dd>
-<dd><code><a href="../../../../system/ArgumentException.html" title="class in system">ArgumentException</a></code> - if the .NET member raises it</dd>
-<dd><code><a href="../../../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a></code> - if the .NET member raises it</dd>
 <dt><span class="seeLabel">See Also:</span></dt>
 <dd><a href="https://learn.microsoft.com/dotnet/api/System.Windows.Media.Animation.SingleAnimationBase.GetCurrentValue" target="_top">.NET documentation</a></dd>
 </dl>

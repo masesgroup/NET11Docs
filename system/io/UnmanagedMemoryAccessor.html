@@ -401,7 +401,7 @@ implements java.lang.AutoCloseable</pre>
 </td>
 </tr>
 <tr id="i22" class="altColor">
-<td class="colFirst"><code><a href="../../system/Single.html" title="class in system">Single</a></code></td>
+<td class="colFirst"><code>float</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../system/io/UnmanagedMemoryAccessor.html#ReadSingle-long-">ReadSingle</a></span>(long&nbsp;position)</code>
 <div class="block">Invokes the .NET member ReadSingle.</div>
 </td>
@@ -467,43 +467,43 @@ implements java.lang.AutoCloseable</pre>
 </tr>
 <tr id="i32" class="altColor">
 <td class="colFirst"><code>void</code></td>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../system/io/UnmanagedMemoryAccessor.html#Write-long-float-">Write</a></span>(long&nbsp;position,
+     float&nbsp;value)</code>
+<div class="block">Invokes the .NET member Write.</div>
+</td>
+</tr>
+<tr id="i33" class="rowColor">
+<td class="colFirst"><code>void</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../system/io/UnmanagedMemoryAccessor.html#Write-long-int-">Write</a></span>(long&nbsp;position,
      int&nbsp;value)</code>
 <div class="block">Invokes the .NET member Write.</div>
 </td>
 </tr>
-<tr id="i33" class="rowColor">
+<tr id="i34" class="altColor">
 <td class="colFirst"><code>&lt;T extends <a href="../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br>void</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../system/io/UnmanagedMemoryAccessor.html#Write-long-org.mases.jcobridge.netreflection.JCORefOut-">Write</a></span>(long&nbsp;position,
      <a href="../../org/mases/jcobridge/netreflection/JCORefOut.html" title="class in org.mases.jcobridge.netreflection">JCORefOut</a>&lt;T&gt;&nbsp;structure)</code>
 <div class="block">Invokes the .NET member Write.</div>
 </td>
 </tr>
-<tr id="i34" class="altColor">
+<tr id="i35" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../system/io/UnmanagedMemoryAccessor.html#Write-long-long-">Write</a></span>(long&nbsp;position,
      long&nbsp;value)</code>
 <div class="block">Invokes the .NET member Write.</div>
 </td>
 </tr>
-<tr id="i35" class="rowColor">
+<tr id="i36" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../system/io/UnmanagedMemoryAccessor.html#Write-long-system.SByte-">Write</a></span>(long&nbsp;position,
      <a href="../../system/SByte.html" title="class in system">SByte</a>&nbsp;value)</code>
 <div class="block">Invokes the .NET member Write.</div>
 </td>
 </tr>
-<tr id="i36" class="altColor">
+<tr id="i37" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../system/io/UnmanagedMemoryAccessor.html#Write-long-short-">Write</a></span>(long&nbsp;position,
      short&nbsp;value)</code>
-<div class="block">Invokes the .NET member Write.</div>
-</td>
-</tr>
-<tr id="i37" class="rowColor">
-<td class="colFirst"><code>void</code></td>
-<td class="colLast"><code><span class="memberNameLink"><a href="../../system/io/UnmanagedMemoryAccessor.html#Write-long-system.Single-">Write</a></span>(long&nbsp;position,
-     <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;value)</code>
 <div class="block">Invokes the .NET member Write.</div>
 </td>
 </tr>
@@ -1414,17 +1414,17 @@ implements java.lang.AutoCloseable</pre>
 <ul class="blockList">
 <li class="blockList">
 <h4>ReadSingle</h4>
-<pre>public&nbsp;<a href="../../system/Single.html" title="class in system">Single</a>&nbsp;ReadSingle(long&nbsp;position)
-                  throws java.lang.Throwable,
-                         <a href="../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
-                         <a href="../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a>,
-                         <a href="../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a>,
-                         <a href="../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a>,
-                         <a href="../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a>,
-                         <a href="../../system/ArrayTypeMismatchException.html" title="class in system">ArrayTypeMismatchException</a>,
-                         <a href="../../system/NotSupportedException.html" title="class in system">NotSupportedException</a>,
-                         <a href="../../system/ObjectDisposedException.html" title="class in system">ObjectDisposedException</a>,
-                         <a href="../../system/RankException.html" title="class in system">RankException</a></pre>
+<pre>public&nbsp;float&nbsp;ReadSingle(long&nbsp;position)
+                 throws java.lang.Throwable,
+                        <a href="../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
+                        <a href="../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a>,
+                        <a href="../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a>,
+                        <a href="../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a>,
+                        <a href="../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a>,
+                        <a href="../../system/ArrayTypeMismatchException.html" title="class in system">ArrayTypeMismatchException</a>,
+                        <a href="../../system/NotSupportedException.html" title="class in system">NotSupportedException</a>,
+                        <a href="../../system/ObjectDisposedException.html" title="class in system">ObjectDisposedException</a>,
+                        <a href="../../system/RankException.html" title="class in system">RankException</a></pre>
 <div class="block">Invokes the .NET member ReadSingle.</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
@@ -1776,6 +1776,43 @@ implements java.lang.AutoCloseable</pre>
 </dl>
 </li>
 </ul>
+<a name="Write-long-float-">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>Write</h4>
+<pre>public&nbsp;void&nbsp;Write(long&nbsp;position,
+                  float&nbsp;value)
+           throws java.lang.Throwable,
+                  <a href="../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
+                  <a href="../../system/NotSupportedException.html" title="class in system">NotSupportedException</a>,
+                  <a href="../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a>,
+                  <a href="../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a>,
+                  <a href="../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a>,
+                  <a href="../../system/ObjectDisposedException.html" title="class in system">ObjectDisposedException</a>,
+                  <a href="../../system/IndexOutOfRangeException.html" title="class in system">IndexOutOfRangeException</a>,
+                  <a href="../../system/FormatException.html" title="class in system">FormatException</a></pre>
+<div class="block">Invokes the .NET member Write.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>position</code> - the argument of type <code>long</code></dd>
+<dd><code>value</code> - the argument of type <code>float</code></dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
+<dd><code><a href="../../system/ArgumentException.html" title="class in system">ArgumentException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../system/NotSupportedException.html" title="class in system">NotSupportedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../system/ObjectDisposedException.html" title="class in system">ObjectDisposedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../system/IndexOutOfRangeException.html" title="class in system">IndexOutOfRangeException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../system/FormatException.html" title="class in system">FormatException</a></code> - if the .NET member raises it</dd>
+<dt><span class="seeLabel">See Also:</span></dt>
+<dd><a href="https://learn.microsoft.com/dotnet/api/System.IO.UnmanagedMemoryAccessor.Write" target="_top">.NET documentation</a></dd>
+</dl>
+</li>
+</ul>
 <a name="Write-long-int-">
 <!--   -->
 </a>
@@ -1968,43 +2005,6 @@ implements java.lang.AutoCloseable</pre>
 <dd><code><a href="../../system/ArrayTypeMismatchException.html" title="class in system">ArrayTypeMismatchException</a></code> - if the .NET member raises it</dd>
 <dd><code><a href="../../system/globalization/CultureNotFoundException.html" title="class in system.globalization">CultureNotFoundException</a></code> - if the .NET member raises it</dd>
 <dd><code><a href="../../system/ObjectDisposedException.html" title="class in system">ObjectDisposedException</a></code> - if the .NET member raises it</dd>
-<dt><span class="seeLabel">See Also:</span></dt>
-<dd><a href="https://learn.microsoft.com/dotnet/api/System.IO.UnmanagedMemoryAccessor.Write" target="_top">.NET documentation</a></dd>
-</dl>
-</li>
-</ul>
-<a name="Write-long-system.Single-">
-<!--   -->
-</a>
-<ul class="blockList">
-<li class="blockList">
-<h4>Write</h4>
-<pre>public&nbsp;void&nbsp;Write(long&nbsp;position,
-                  <a href="../../system/Single.html" title="class in system">Single</a>&nbsp;value)
-           throws java.lang.Throwable,
-                  <a href="../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
-                  <a href="../../system/NotSupportedException.html" title="class in system">NotSupportedException</a>,
-                  <a href="../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a>,
-                  <a href="../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a>,
-                  <a href="../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a>,
-                  <a href="../../system/ObjectDisposedException.html" title="class in system">ObjectDisposedException</a>,
-                  <a href="../../system/IndexOutOfRangeException.html" title="class in system">IndexOutOfRangeException</a>,
-                  <a href="../../system/FormatException.html" title="class in system">FormatException</a></pre>
-<div class="block">Invokes the .NET member Write.</div>
-<dl>
-<dt><span class="paramLabel">Parameters:</span></dt>
-<dd><code>position</code> - the argument of type <code>long</code></dd>
-<dd><code>value</code> - the argument of type <code>Single</code></dd>
-<dt><span class="throwsLabel">Throws:</span></dt>
-<dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
-<dd><code><a href="../../system/ArgumentException.html" title="class in system">ArgumentException</a></code> - if the .NET member raises it</dd>
-<dd><code><a href="../../system/NotSupportedException.html" title="class in system">NotSupportedException</a></code> - if the .NET member raises it</dd>
-<dd><code><a href="../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a></code> - if the .NET member raises it</dd>
-<dd><code><a href="../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a></code> - if the .NET member raises it</dd>
-<dd><code><a href="../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a></code> - if the .NET member raises it</dd>
-<dd><code><a href="../../system/ObjectDisposedException.html" title="class in system">ObjectDisposedException</a></code> - if the .NET member raises it</dd>
-<dd><code><a href="../../system/IndexOutOfRangeException.html" title="class in system">IndexOutOfRangeException</a></code> - if the .NET member raises it</dd>
-<dd><code><a href="../../system/FormatException.html" title="class in system">FormatException</a></code> - if the .NET member raises it</dd>
 <dt><span class="seeLabel">See Also:</span></dt>
 <dd><a href="https://learn.microsoft.com/dotnet/api/System.IO.UnmanagedMemoryAccessor.Write" target="_top">.NET documentation</a></dd>
 </dl>

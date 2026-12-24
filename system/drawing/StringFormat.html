@@ -50,7 +50,7 @@
     catch(err) {
     }
 //-->
-var methods = {"i0":9,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":9,"i9":9,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10,"i18":10,"i19":10,"i20":10,"i21":10,"i22":10,"i23":10,"i24":10,"i25":10,"i26":10,"i27":10};
+var methods = {"i0":9,"i1":10,"i2":10,"i3":10,"i4":10,"i5":10,"i6":10,"i7":10,"i8":9,"i9":9,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10,"i18":10,"i19":10,"i20":10,"i21":10,"i22":10,"i23":10,"i24":10,"i25":10,"i26":10,"i27":10,"i28":10};
 var tabs = {65535:["t0","All Methods"],1:["t1","Static Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -370,8 +370,8 @@ implements java.lang.AutoCloseable</pre>
 </td>
 </tr>
 <tr id="i17" class="rowColor">
-<td class="colFirst"><code><a href="../../system/Single.html" title="class in system">Single</a>[]</code></td>
-<td class="colLast"><code><span class="memberNameLink"><a href="../../system/drawing/StringFormat.html#GetTabStops-org.mases.jcobridge.netreflection.JCORefOut-">GetTabStops</a></span>(<a href="../../org/mases/jcobridge/netreflection/JCORefOut.html" title="class in org.mases.jcobridge.netreflection">JCORefOut</a>&lt;<a href="../../system/Single.html" title="class in system">Single</a>&gt;&nbsp;firstTabOffset)</code>
+<td class="colFirst"><code>float[]</code></td>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../system/drawing/StringFormat.html#GetTabStops-org.mases.jcobridge.netreflection.JCORefOut-">GetTabStops</a></span>(<a href="../../org/mases/jcobridge/netreflection/JCORefOut.html" title="class in org.mases.jcobridge.netreflection">JCORefOut</a>&lt;java.util.concurrent.atomic.AtomicReference&lt;java.lang.Float&gt;&gt;&nbsp;firstTabOffset)</code>
 <div class="block">Invokes the .NET member GetTabStops.</div>
 </td>
 </tr>
@@ -426,12 +426,19 @@ implements java.lang.AutoCloseable</pre>
 </tr>
 <tr id="i26" class="altColor">
 <td class="colFirst"><code>void</code></td>
-<td class="colLast"><code><span class="memberNameLink"><a href="../../system/drawing/StringFormat.html#SetTabStops-system.Single-system.Single:A-">SetTabStops</a></span>(<a href="../../system/Single.html" title="class in system">Single</a>&nbsp;firstTabOffset,
-           <a href="../../system/Single.html" title="class in system">Single</a>[]&nbsp;tabStops)</code>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../system/drawing/StringFormat.html#SetTabStops-float-float:A-">SetTabStops</a></span>(float&nbsp;firstTabOffset,
+           float[]&nbsp;tabStops)</code>
 <div class="block">Invokes the .NET member SetTabStops.</div>
 </td>
 </tr>
 <tr id="i27" class="rowColor">
+<td class="colFirst"><code>void</code></td>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../system/drawing/StringFormat.html#SetTabStops-float-org.mases.jcobridge.netreflection.JCORefOut-">SetTabStops</a></span>(float&nbsp;dupParam0,
+           <a href="../../org/mases/jcobridge/netreflection/JCORefOut.html" title="class in org.mases.jcobridge.netreflection">JCORefOut</a>&nbsp;dupParam1)</code>
+<div class="block">Invokes the .NET member SetTabStops.</div>
+</td>
+</tr>
+<tr id="i28" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../system/drawing/StringFormat.html#setTrimming-system.drawing.StringTrimming-">setTrimming</a></span>(<a href="../../system/drawing/StringTrimming.html" title="class in system.drawing">StringTrimming</a>&nbsp;Trimming)</code>
 <div class="block">Sets the value of the .NET property Trimming.</div>
@@ -1214,22 +1221,22 @@ implements java.lang.AutoCloseable</pre>
 <ul class="blockList">
 <li class="blockList">
 <h4>GetTabStops</h4>
-<pre>public&nbsp;<a href="../../system/Single.html" title="class in system">Single</a>[]&nbsp;GetTabStops(<a href="../../org/mases/jcobridge/netreflection/JCORefOut.html" title="class in org.mases.jcobridge.netreflection">JCORefOut</a>&lt;<a href="../../system/Single.html" title="class in system">Single</a>&gt;&nbsp;firstTabOffset)
-                     throws java.lang.Throwable,
-                            <a href="../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a>,
-                            <a href="../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
-                            <a href="../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a>,
-                            <a href="../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a>,
-                            <a href="../../system/globalization/CultureNotFoundException.html" title="class in system.globalization">CultureNotFoundException</a>,
-                            <a href="../../system/ArrayTypeMismatchException.html" title="class in system">ArrayTypeMismatchException</a>,
-                            <a href="../../system/NotSupportedException.html" title="class in system">NotSupportedException</a>,
-                            <a href="../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a>,
-                            <a href="../../system/IndexOutOfRangeException.html" title="class in system">IndexOutOfRangeException</a>,
-                            <a href="../../system/FormatException.html" title="class in system">FormatException</a></pre>
+<pre>public&nbsp;float[]&nbsp;GetTabStops(<a href="../../org/mases/jcobridge/netreflection/JCORefOut.html" title="class in org.mases.jcobridge.netreflection">JCORefOut</a>&lt;java.util.concurrent.atomic.AtomicReference&lt;java.lang.Float&gt;&gt;&nbsp;firstTabOffset)
+                    throws java.lang.Throwable,
+                           <a href="../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a>,
+                           <a href="../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
+                           <a href="../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a>,
+                           <a href="../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a>,
+                           <a href="../../system/globalization/CultureNotFoundException.html" title="class in system.globalization">CultureNotFoundException</a>,
+                           <a href="../../system/ArrayTypeMismatchException.html" title="class in system">ArrayTypeMismatchException</a>,
+                           <a href="../../system/NotSupportedException.html" title="class in system">NotSupportedException</a>,
+                           <a href="../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a>,
+                           <a href="../../system/IndexOutOfRangeException.html" title="class in system">IndexOutOfRangeException</a>,
+                           <a href="../../system/FormatException.html" title="class in system">FormatException</a></pre>
 <div class="block">Invokes the .NET member GetTabStops.</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
-<dd><code>firstTabOffset</code> - the argument of type <code>JCORefOut&lt;Single&gt;</code></dd>
+<dd><code>firstTabOffset</code> - the argument of type <code>JCORefOut&lt;java.util.concurrent.atomic.AtomicReference&lt;java.lang.Float&gt;&gt;</code></dd>
 <dt><span class="returnLabel">Returns:</span></dt>
 <dd>the value returned by the .NET member</dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
@@ -1545,14 +1552,14 @@ implements java.lang.AutoCloseable</pre>
 </dl>
 </li>
 </ul>
-<a name="SetTabStops-system.Single-system.Single:A-">
+<a name="SetTabStops-float-float:A-">
 <!--   -->
 </a>
 <ul class="blockList">
 <li class="blockList">
 <h4>SetTabStops</h4>
-<pre>public&nbsp;void&nbsp;SetTabStops(<a href="../../system/Single.html" title="class in system">Single</a>&nbsp;firstTabOffset,
-                        <a href="../../system/Single.html" title="class in system">Single</a>[]&nbsp;tabStops)
+<pre>public&nbsp;void&nbsp;SetTabStops(float&nbsp;firstTabOffset,
+                        float[]&nbsp;tabStops)
                  throws java.lang.Throwable,
                         <a href="../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
                         <a href="../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a>,
@@ -1566,8 +1573,47 @@ implements java.lang.AutoCloseable</pre>
 <div class="block">Invokes the .NET member SetTabStops.</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
-<dd><code>firstTabOffset</code> - the argument of type <code>Single</code></dd>
-<dd><code>tabStops</code> - the argument of type <code>Single[]</code></dd>
+<dd><code>firstTabOffset</code> - the argument of type <code>float</code></dd>
+<dd><code>tabStops</code> - the argument of type <code>float[]</code></dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
+<dd><code><a href="../../system/ArgumentException.html" title="class in system">ArgumentException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../system/NotSupportedException.html" title="class in system">NotSupportedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../system/ObjectDisposedException.html" title="class in system">ObjectDisposedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../system/IndexOutOfRangeException.html" title="class in system">IndexOutOfRangeException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../system/FormatException.html" title="class in system">FormatException</a></code> - if the .NET member raises it</dd>
+<dt><span class="seeLabel">See Also:</span></dt>
+<dd><a href="https://learn.microsoft.com/dotnet/api/System.Drawing.StringFormat.SetTabStops" target="_top">.NET documentation</a></dd>
+</dl>
+</li>
+</ul>
+<a name="SetTabStops-float-org.mases.jcobridge.netreflection.JCORefOut-">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>SetTabStops</h4>
+<pre>public&nbsp;void&nbsp;SetTabStops(float&nbsp;dupParam0,
+                        <a href="../../org/mases/jcobridge/netreflection/JCORefOut.html" title="class in org.mases.jcobridge.netreflection">JCORefOut</a>&nbsp;dupParam1)
+                 throws java.lang.Throwable,
+                        <a href="../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
+                        <a href="../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a>,
+                        <a href="../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a>,
+                        <a href="../../system/NotSupportedException.html" title="class in system">NotSupportedException</a>,
+                        <a href="../../system/ObjectDisposedException.html" title="class in system">ObjectDisposedException</a>,
+                        <a href="../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a>,
+                        <a href="../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a>,
+                        <a href="../../system/IndexOutOfRangeException.html" title="class in system">IndexOutOfRangeException</a>,
+                        <a href="../../system/FormatException.html" title="class in system">FormatException</a></pre>
+<div class="block">Invokes the .NET member SetTabStops.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>dupParam0</code> - the argument of type <code>float</code></dd>
+<dd><code>dupParam1</code> - the argument of type <code>JCORefOut</code></dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
 <dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
 <dd><code><a href="../../system/ArgumentException.html" title="class in system">ArgumentException</a></code> - if the .NET member raises it</dd>

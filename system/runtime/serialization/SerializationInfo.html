@@ -311,26 +311,33 @@ extends <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" titl
 </tr>
 <tr id="i6" class="altColor">
 <td class="colFirst"><code>void</code></td>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../../system/runtime/serialization/SerializationInfo.html#AddValue-java.lang.String-float-">AddValue</a></span>(java.lang.String&nbsp;name,
+        float&nbsp;value)</code>
+<div class="block">Invokes the .NET member AddValue.</div>
+</td>
+</tr>
+<tr id="i7" class="rowColor">
+<td class="colFirst"><code>void</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../system/runtime/serialization/SerializationInfo.html#AddValue-java.lang.String-int-">AddValue</a></span>(java.lang.String&nbsp;name,
         int&nbsp;value)</code>
 <div class="block">Invokes the .NET member AddValue.</div>
 </td>
 </tr>
-<tr id="i7" class="rowColor">
+<tr id="i8" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../system/runtime/serialization/SerializationInfo.html#AddValue-java.lang.String-long-">AddValue</a></span>(java.lang.String&nbsp;name,
         long&nbsp;value)</code>
 <div class="block">Invokes the .NET member AddValue.</div>
 </td>
 </tr>
-<tr id="i8" class="altColor">
+<tr id="i9" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../system/runtime/serialization/SerializationInfo.html#AddValue-java.lang.String-org.mases.jcobridge.netreflection.NetObject-">AddValue</a></span>(java.lang.String&nbsp;name,
         <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;value)</code>
 <div class="block">Invokes the .NET member AddValue.</div>
 </td>
 </tr>
-<tr id="i9" class="rowColor">
+<tr id="i10" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../system/runtime/serialization/SerializationInfo.html#AddValue-java.lang.String-org.mases.jcobridge.netreflection.NetObject-org.mases.jcobridge.netreflection.NetType-">AddValue</a></span>(java.lang.String&nbsp;name,
         <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;value,
@@ -338,24 +345,17 @@ extends <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" titl
 <div class="block">Invokes the .NET member AddValue.</div>
 </td>
 </tr>
-<tr id="i10" class="altColor">
+<tr id="i11" class="rowColor">
 <td class="colFirst"><code>void</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../system/runtime/serialization/SerializationInfo.html#AddValue-java.lang.String-system.SByte-">AddValue</a></span>(java.lang.String&nbsp;name,
         <a href="../../../system/SByte.html" title="class in system">SByte</a>&nbsp;value)</code>
 <div class="block">Invokes the .NET member AddValue.</div>
 </td>
 </tr>
-<tr id="i11" class="rowColor">
+<tr id="i12" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../system/runtime/serialization/SerializationInfo.html#AddValue-java.lang.String-short-">AddValue</a></span>(java.lang.String&nbsp;name,
         short&nbsp;value)</code>
-<div class="block">Invokes the .NET member AddValue.</div>
-</td>
-</tr>
-<tr id="i12" class="altColor">
-<td class="colFirst"><code>void</code></td>
-<td class="colLast"><code><span class="memberNameLink"><a href="../../../system/runtime/serialization/SerializationInfo.html#AddValue-java.lang.String-system.Single-">AddValue</a></span>(java.lang.String&nbsp;name,
-        <a href="../../../system/Single.html" title="class in system">Single</a>&nbsp;value)</code>
 <div class="block">Invokes the .NET member AddValue.</div>
 </td>
 </tr>
@@ -519,7 +519,7 @@ extends <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" titl
 </td>
 </tr>
 <tr id="i39" class="rowColor">
-<td class="colFirst"><code><a href="../../../system/Single.html" title="class in system">Single</a></code></td>
+<td class="colFirst"><code>float</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../system/runtime/serialization/SerializationInfo.html#GetSingle-java.lang.String-">GetSingle</a></span>(java.lang.String&nbsp;name)</code>
 <div class="block">Invokes the .NET member GetSingle.</div>
 </td>
@@ -1045,6 +1045,47 @@ extends <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" titl
 </dl>
 </li>
 </ul>
+<a name="AddValue-java.lang.String-float-">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>AddValue</h4>
+<pre>public&nbsp;void&nbsp;AddValue(java.lang.String&nbsp;name,
+                     float&nbsp;value)
+              throws java.lang.Throwable,
+                     <a href="../../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
+                     <a href="../../../system/NotSupportedException.html" title="class in system">NotSupportedException</a>,
+                     <a href="../../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a>,
+                     <a href="../../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a>,
+                     <a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a>,
+                     <a href="../../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a>,
+                     <a href="../../../system/IndexOutOfRangeException.html" title="class in system">IndexOutOfRangeException</a>,
+                     <a href="../../../system/RankException.html" title="class in system">RankException</a>,
+                     <a href="../../../system/ArrayTypeMismatchException.html" title="class in system">ArrayTypeMismatchException</a>,
+                     <a href="../../../system/runtime/serialization/SerializationException.html" title="class in system.runtime.serialization">SerializationException</a></pre>
+<div class="block">Invokes the .NET member AddValue.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>name</code> - the argument of type <code>java.lang.String</code></dd>
+<dd><code>value</code> - the argument of type <code>float</code></dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
+<dd><code><a href="../../../system/ArgumentException.html" title="class in system">ArgumentException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/NotSupportedException.html" title="class in system">NotSupportedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/IndexOutOfRangeException.html" title="class in system">IndexOutOfRangeException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/RankException.html" title="class in system">RankException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/ArrayTypeMismatchException.html" title="class in system">ArrayTypeMismatchException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/runtime/serialization/SerializationException.html" title="class in system.runtime.serialization">SerializationException</a></code> - if the .NET member raises it</dd>
+<dt><span class="seeLabel">See Also:</span></dt>
+<dd><a href="https://learn.microsoft.com/dotnet/api/System.Runtime.Serialization.SerializationInfo.AddValue" target="_top">.NET documentation</a></dd>
+</dl>
+</li>
+</ul>
 <a name="AddValue-java.lang.String-int-">
 <!--   -->
 </a>
@@ -1274,47 +1315,6 @@ extends <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" titl
 <dt><span class="paramLabel">Parameters:</span></dt>
 <dd><code>name</code> - the argument of type <code>java.lang.String</code></dd>
 <dd><code>value</code> - the argument of type <code>short</code></dd>
-<dt><span class="throwsLabel">Throws:</span></dt>
-<dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
-<dd><code><a href="../../../system/ArgumentException.html" title="class in system">ArgumentException</a></code> - if the .NET member raises it</dd>
-<dd><code><a href="../../../system/NotSupportedException.html" title="class in system">NotSupportedException</a></code> - if the .NET member raises it</dd>
-<dd><code><a href="../../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a></code> - if the .NET member raises it</dd>
-<dd><code><a href="../../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a></code> - if the .NET member raises it</dd>
-<dd><code><a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>
-<dd><code><a href="../../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a></code> - if the .NET member raises it</dd>
-<dd><code><a href="../../../system/IndexOutOfRangeException.html" title="class in system">IndexOutOfRangeException</a></code> - if the .NET member raises it</dd>
-<dd><code><a href="../../../system/RankException.html" title="class in system">RankException</a></code> - if the .NET member raises it</dd>
-<dd><code><a href="../../../system/ArrayTypeMismatchException.html" title="class in system">ArrayTypeMismatchException</a></code> - if the .NET member raises it</dd>
-<dd><code><a href="../../../system/runtime/serialization/SerializationException.html" title="class in system.runtime.serialization">SerializationException</a></code> - if the .NET member raises it</dd>
-<dt><span class="seeLabel">See Also:</span></dt>
-<dd><a href="https://learn.microsoft.com/dotnet/api/System.Runtime.Serialization.SerializationInfo.AddValue" target="_top">.NET documentation</a></dd>
-</dl>
-</li>
-</ul>
-<a name="AddValue-java.lang.String-system.Single-">
-<!--   -->
-</a>
-<ul class="blockList">
-<li class="blockList">
-<h4>AddValue</h4>
-<pre>public&nbsp;void&nbsp;AddValue(java.lang.String&nbsp;name,
-                     <a href="../../../system/Single.html" title="class in system">Single</a>&nbsp;value)
-              throws java.lang.Throwable,
-                     <a href="../../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
-                     <a href="../../../system/NotSupportedException.html" title="class in system">NotSupportedException</a>,
-                     <a href="../../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a>,
-                     <a href="../../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a>,
-                     <a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a>,
-                     <a href="../../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a>,
-                     <a href="../../../system/IndexOutOfRangeException.html" title="class in system">IndexOutOfRangeException</a>,
-                     <a href="../../../system/RankException.html" title="class in system">RankException</a>,
-                     <a href="../../../system/ArrayTypeMismatchException.html" title="class in system">ArrayTypeMismatchException</a>,
-                     <a href="../../../system/runtime/serialization/SerializationException.html" title="class in system.runtime.serialization">SerializationException</a></pre>
-<div class="block">Invokes the .NET member AddValue.</div>
-<dl>
-<dt><span class="paramLabel">Parameters:</span></dt>
-<dd><code>name</code> - the argument of type <code>java.lang.String</code></dd>
-<dd><code>value</code> - the argument of type <code>Single</code></dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
 <dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
 <dd><code><a href="../../../system/ArgumentException.html" title="class in system">ArgumentException</a></code> - if the .NET member raises it</dd>
@@ -2098,17 +2098,17 @@ extends <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" titl
 <ul class="blockList">
 <li class="blockList">
 <h4>GetSingle</h4>
-<pre>public&nbsp;<a href="../../../system/Single.html" title="class in system">Single</a>&nbsp;GetSingle(java.lang.String&nbsp;name)
-                 throws java.lang.Throwable,
-                        <a href="../../../system/NotSupportedException.html" title="class in system">NotSupportedException</a>,
-                        <a href="../../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
-                        <a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a>,
-                        <a href="../../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a>,
-                        <a href="../../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a>,
-                        <a href="../../../system/IndexOutOfRangeException.html" title="class in system">IndexOutOfRangeException</a>,
-                        <a href="../../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a>,
-                        <a href="../../../system/FormatException.html" title="class in system">FormatException</a>,
-                        <a href="../../../system/runtime/serialization/SerializationException.html" title="class in system.runtime.serialization">SerializationException</a></pre>
+<pre>public&nbsp;float&nbsp;GetSingle(java.lang.String&nbsp;name)
+                throws java.lang.Throwable,
+                       <a href="../../../system/NotSupportedException.html" title="class in system">NotSupportedException</a>,
+                       <a href="../../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
+                       <a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a>,
+                       <a href="../../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a>,
+                       <a href="../../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a>,
+                       <a href="../../../system/IndexOutOfRangeException.html" title="class in system">IndexOutOfRangeException</a>,
+                       <a href="../../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a>,
+                       <a href="../../../system/FormatException.html" title="class in system">FormatException</a>,
+                       <a href="../../../system/runtime/serialization/SerializationException.html" title="class in system.runtime.serialization">SerializationException</a></pre>
 <div class="block">Invokes the .NET member GetSingle.</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
