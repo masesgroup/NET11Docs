@@ -47,7 +47,7 @@
     catch(err) {
     }
 //-->
-var methods = {"i0":9,"i1":9,"i2":9,"i3":9,"i4":9,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10,"i18":10,"i19":10,"i20":9,"i21":9,"i22":9,"i23":9,"i24":9,"i25":9,"i26":9,"i27":9,"i28":9,"i29":9,"i30":9,"i31":9,"i32":9,"i33":9,"i34":9,"i35":9,"i36":9,"i37":9,"i38":10,"i39":9,"i40":9,"i41":9,"i42":9,"i43":9,"i44":9,"i45":9,"i46":9,"i47":9,"i48":9};
+var methods = {"i0":9,"i1":9,"i2":9,"i3":9,"i4":9,"i5":10,"i6":10,"i7":10,"i8":10,"i9":10,"i10":10,"i11":10,"i12":10,"i13":10,"i14":10,"i15":10,"i16":10,"i17":10,"i18":10,"i19":10,"i20":9,"i21":9,"i22":9,"i23":9,"i24":9,"i25":9,"i26":9,"i27":9,"i28":9,"i29":9,"i30":9,"i31":9,"i32":9,"i33":9,"i34":9,"i35":9,"i36":9,"i37":9,"i38":9,"i39":9,"i40":9,"i41":9,"i42":9,"i43":9,"i44":9,"i45":9,"i46":10,"i47":9,"i48":9,"i49":9,"i50":9,"i51":9,"i52":9,"i53":9,"i54":9,"i55":9,"i56":9,"i57":9,"i58":9,"i59":9,"i60":9};
 var tabs = {65535:["t0","All Methods"],1:["t1","Static Methods"],2:["t2","Instance Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -417,18 +417,35 @@ extends <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" titl
 </tr>
 <tr id="i20" class="altColor">
 <td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
-<td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#KeyedScoped-org.mases.jcobridge.netreflection.NetObject-">KeyedScoped</a></span>(<a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey)</code>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#KeyedScoped-java.lang.Class-java.lang.Class-org.mases.jcobridge.netreflection.NetObject-">KeyedScoped</a></span>(java.lang.Class&lt;TService&gt;&nbsp;typeArgumentTService,
+           java.lang.Class&lt;TImplementation&gt;&nbsp;typeArgumentTImplementation,
+           <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey)</code>
 <div class="block">Invokes the .NET member KeyedScoped.</div>
 </td>
 </tr>
 <tr id="i21" class="rowColor">
+<td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#KeyedScoped-java.lang.Class-java.lang.Class-org.mases.jcobridge.netreflection.NetObject-system.Func_3-">KeyedScoped</a></span>(java.lang.Class&lt;TService&gt;&nbsp;typeArgumentTService,
+           java.lang.Class&lt;TImplementation&gt;&nbsp;typeArgumentTImplementation,
+           <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey,
+           <a href="../../../system/Func_3.html" title="class in system">Func_3</a>&nbsp;implementationFactory)</code>
+<div class="block">Invokes the .NET member KeyedScoped.</div>
+</td>
+</tr>
+<tr id="i22" class="altColor">
+<td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#KeyedScoped-org.mases.jcobridge.netreflection.NetObject-">KeyedScoped</a></span>(<a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey)</code>
+<div class="block">Invokes the .NET member KeyedScoped.</div>
+</td>
+</tr>
+<tr id="i23" class="rowColor">
 <td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#KeyedScoped-org.mases.jcobridge.netreflection.NetObject-system.Func_3-">KeyedScoped</a></span>(<a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey,
            <a href="../../../system/Func_3.html" title="class in system">Func_3</a>&nbsp;implementationFactory)</code>
 <div class="block">Invokes the .NET member KeyedScoped.</div>
 </td>
 </tr>
-<tr id="i22" class="altColor">
+<tr id="i24" class="altColor">
 <td class="colFirst"><code>static <a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#KeyedScoped-org.mases.jcobridge.netreflection.NetType-org.mases.jcobridge.netreflection.NetObject-system.Func_3-">KeyedScoped</a></span>(<a href="../../../org/mases/jcobridge/netreflection/NetType.html" title="class in org.mases.jcobridge.netreflection">NetType</a>&nbsp;service,
            <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey,
@@ -436,7 +453,7 @@ extends <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" titl
 <div class="block">Invokes the .NET member KeyedScoped.</div>
 </td>
 </tr>
-<tr id="i23" class="rowColor">
+<tr id="i25" class="rowColor">
 <td class="colFirst"><code>static <a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#KeyedScoped-org.mases.jcobridge.netreflection.NetType-org.mases.jcobridge.netreflection.NetObject-org.mases.jcobridge.netreflection.NetType-">KeyedScoped</a></span>(<a href="../../../org/mases/jcobridge/netreflection/NetType.html" title="class in org.mases.jcobridge.netreflection">NetType</a>&nbsp;service,
            <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey,
@@ -444,27 +461,44 @@ extends <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" titl
 <div class="block">Invokes the .NET member KeyedScoped.</div>
 </td>
 </tr>
-<tr id="i24" class="altColor">
+<tr id="i26" class="altColor">
+<td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#KeyedSingleton-java.lang.Class-java.lang.Class-org.mases.jcobridge.netreflection.NetObject-">KeyedSingleton</a></span>(java.lang.Class&lt;TService&gt;&nbsp;typeArgumentTService,
+              java.lang.Class&lt;TImplementation&gt;&nbsp;typeArgumentTImplementation,
+              <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey)</code>
+<div class="block">Invokes the .NET member KeyedSingleton.</div>
+</td>
+</tr>
+<tr id="i27" class="rowColor">
+<td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#KeyedSingleton-java.lang.Class-java.lang.Class-org.mases.jcobridge.netreflection.NetObject-system.Func_3-">KeyedSingleton</a></span>(java.lang.Class&lt;TService&gt;&nbsp;typeArgumentTService,
+              java.lang.Class&lt;TImplementation&gt;&nbsp;typeArgumentTImplementation,
+              <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey,
+              <a href="../../../system/Func_3.html" title="class in system">Func_3</a>&nbsp;implementationFactory)</code>
+<div class="block">Invokes the .NET member KeyedSingleton.</div>
+</td>
+</tr>
+<tr id="i28" class="altColor">
 <td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#KeyedSingleton-org.mases.jcobridge.netreflection.NetObject-">KeyedSingleton</a></span>(<a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey)</code>
 <div class="block">Invokes the .NET member KeyedSingleton.</div>
 </td>
 </tr>
-<tr id="i25" class="rowColor">
+<tr id="i29" class="rowColor">
 <td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#KeyedSingleton-org.mases.jcobridge.netreflection.NetObject-system.Func_3-">KeyedSingleton</a></span>(<a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey,
               <a href="../../../system/Func_3.html" title="class in system">Func_3</a>&nbsp;implementationFactory)</code>
 <div class="block">Invokes the .NET member KeyedSingleton.</div>
 </td>
 </tr>
-<tr id="i26" class="altColor">
+<tr id="i30" class="altColor">
 <td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#KeyedSingleton-org.mases.jcobridge.netreflection.NetObject-TService-">KeyedSingleton</a></span>(<a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey,
               TService&nbsp;implementationInstance)</code>
 <div class="block">Invokes the .NET member KeyedSingleton.</div>
 </td>
 </tr>
-<tr id="i27" class="rowColor">
+<tr id="i31" class="rowColor">
 <td class="colFirst"><code>static <a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#KeyedSingleton-org.mases.jcobridge.netreflection.NetType-org.mases.jcobridge.netreflection.NetObject-system.Func_3-">KeyedSingleton</a></span>(<a href="../../../org/mases/jcobridge/netreflection/NetType.html" title="class in org.mases.jcobridge.netreflection">NetType</a>&nbsp;serviceType,
               <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey,
@@ -472,7 +506,7 @@ extends <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" titl
 <div class="block">Invokes the .NET member KeyedSingleton.</div>
 </td>
 </tr>
-<tr id="i28" class="altColor">
+<tr id="i32" class="altColor">
 <td class="colFirst"><code>static <a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#KeyedSingleton-org.mases.jcobridge.netreflection.NetType-org.mases.jcobridge.netreflection.NetObject-org.mases.jcobridge.netreflection.NetObject-">KeyedSingleton</a></span>(<a href="../../../org/mases/jcobridge/netreflection/NetType.html" title="class in org.mases.jcobridge.netreflection">NetType</a>&nbsp;serviceType,
               <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey,
@@ -480,7 +514,7 @@ extends <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" titl
 <div class="block">Invokes the .NET member KeyedSingleton.</div>
 </td>
 </tr>
-<tr id="i29" class="rowColor">
+<tr id="i33" class="rowColor">
 <td class="colFirst"><code>static <a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#KeyedSingleton-org.mases.jcobridge.netreflection.NetType-org.mases.jcobridge.netreflection.NetObject-org.mases.jcobridge.netreflection.NetType-">KeyedSingleton</a></span>(<a href="../../../org/mases/jcobridge/netreflection/NetType.html" title="class in org.mases.jcobridge.netreflection">NetType</a>&nbsp;service,
               <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey,
@@ -488,20 +522,37 @@ extends <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" titl
 <div class="block">Invokes the .NET member KeyedSingleton.</div>
 </td>
 </tr>
-<tr id="i30" class="altColor">
+<tr id="i34" class="altColor">
+<td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#KeyedTransient-java.lang.Class-java.lang.Class-org.mases.jcobridge.netreflection.NetObject-">KeyedTransient</a></span>(java.lang.Class&lt;TService&gt;&nbsp;typeArgumentTService,
+              java.lang.Class&lt;TImplementation&gt;&nbsp;typeArgumentTImplementation,
+              <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey)</code>
+<div class="block">Invokes the .NET member KeyedTransient.</div>
+</td>
+</tr>
+<tr id="i35" class="rowColor">
+<td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#KeyedTransient-java.lang.Class-java.lang.Class-org.mases.jcobridge.netreflection.NetObject-system.Func_3-">KeyedTransient</a></span>(java.lang.Class&lt;TService&gt;&nbsp;typeArgumentTService,
+              java.lang.Class&lt;TImplementation&gt;&nbsp;typeArgumentTImplementation,
+              <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey,
+              <a href="../../../system/Func_3.html" title="class in system">Func_3</a>&nbsp;implementationFactory)</code>
+<div class="block">Invokes the .NET member KeyedTransient.</div>
+</td>
+</tr>
+<tr id="i36" class="altColor">
 <td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#KeyedTransient-org.mases.jcobridge.netreflection.NetObject-">KeyedTransient</a></span>(<a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey)</code>
 <div class="block">Invokes the .NET member KeyedTransient.</div>
 </td>
 </tr>
-<tr id="i31" class="rowColor">
+<tr id="i37" class="rowColor">
 <td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#KeyedTransient-org.mases.jcobridge.netreflection.NetObject-system.Func_3-">KeyedTransient</a></span>(<a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey,
               <a href="../../../system/Func_3.html" title="class in system">Func_3</a>&nbsp;implementationFactory)</code>
 <div class="block">Invokes the .NET member KeyedTransient.</div>
 </td>
 </tr>
-<tr id="i32" class="altColor">
+<tr id="i38" class="altColor">
 <td class="colFirst"><code>static <a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#KeyedTransient-org.mases.jcobridge.netreflection.NetType-org.mases.jcobridge.netreflection.NetObject-system.Func_3-">KeyedTransient</a></span>(<a href="../../../org/mases/jcobridge/netreflection/NetType.html" title="class in org.mases.jcobridge.netreflection">NetType</a>&nbsp;service,
               <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey,
@@ -509,7 +560,7 @@ extends <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" titl
 <div class="block">Invokes the .NET member KeyedTransient.</div>
 </td>
 </tr>
-<tr id="i33" class="rowColor">
+<tr id="i39" class="rowColor">
 <td class="colFirst"><code>static <a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#KeyedTransient-org.mases.jcobridge.netreflection.NetType-org.mases.jcobridge.netreflection.NetObject-org.mases.jcobridge.netreflection.NetType-">KeyedTransient</a></span>(<a href="../../../org/mases/jcobridge/netreflection/NetType.html" title="class in org.mases.jcobridge.netreflection">NetType</a>&nbsp;service,
               <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey,
@@ -517,97 +568,142 @@ extends <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" titl
 <div class="block">Invokes the .NET member KeyedTransient.</div>
 </td>
 </tr>
-<tr id="i34" class="altColor">
+<tr id="i40" class="altColor">
 <td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#Scoped--">Scoped</a></span>()</code>
 <div class="block">Invokes the .NET member Scoped.</div>
 </td>
 </tr>
-<tr id="i35" class="rowColor">
+<tr id="i41" class="rowColor">
+<td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#Scoped-java.lang.Class-java.lang.Class-">Scoped</a></span>(java.lang.Class&lt;TService&gt;&nbsp;typeArgumentTService,
+      java.lang.Class&lt;TImplementation&gt;&nbsp;typeArgumentTImplementation)</code>
+<div class="block">Invokes the .NET member Scoped.</div>
+</td>
+</tr>
+<tr id="i42" class="altColor">
+<td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#Scoped-java.lang.Class-java.lang.Class-system.Func_2-">Scoped</a></span>(java.lang.Class&lt;TService&gt;&nbsp;typeArgumentTService,
+      java.lang.Class&lt;TImplementation&gt;&nbsp;typeArgumentTImplementation,
+      <a href="../../../system/Func_2.html" title="class in system">Func_2</a>&nbsp;implementationFactory)</code>
+<div class="block">Invokes the .NET member Scoped.</div>
+</td>
+</tr>
+<tr id="i43" class="rowColor">
 <td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#Scoped-system.Func_2-">Scoped</a></span>(<a href="../../../system/Func_2.html" title="class in system">Func_2</a>&nbsp;implementationFactory)</code>
 <div class="block">Invokes the .NET member Scoped.</div>
 </td>
 </tr>
-<tr id="i36" class="altColor">
+<tr id="i44" class="altColor">
 <td class="colFirst"><code>static <a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#Scoped-org.mases.jcobridge.netreflection.NetType-system.Func_2-">Scoped</a></span>(<a href="../../../org/mases/jcobridge/netreflection/NetType.html" title="class in org.mases.jcobridge.netreflection">NetType</a>&nbsp;service,
       <a href="../../../system/Func_2.html" title="class in system">Func_2</a>&lt;<a href="../../../system/IServiceProvider.html" title="interface in system">IServiceProvider</a>,<a href="../../../system/Object.html" title="class in system">Object</a>&gt;&nbsp;implementationFactory)</code>
 <div class="block">Invokes the .NET member Scoped.</div>
 </td>
 </tr>
-<tr id="i37" class="rowColor">
+<tr id="i45" class="rowColor">
 <td class="colFirst"><code>static <a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#Scoped-org.mases.jcobridge.netreflection.NetType-org.mases.jcobridge.netreflection.NetType-">Scoped</a></span>(<a href="../../../org/mases/jcobridge/netreflection/NetType.html" title="class in org.mases.jcobridge.netreflection">NetType</a>&nbsp;service,
       <a href="../../../org/mases/jcobridge/netreflection/NetType.html" title="class in org.mases.jcobridge.netreflection">NetType</a>&nbsp;implementationType)</code>
 <div class="block">Invokes the .NET member Scoped.</div>
 </td>
 </tr>
-<tr id="i38" class="altColor">
+<tr id="i46" class="altColor">
 <td class="colFirst"><code>void</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#setJCOInstance-org.mases.jcobridge.JCObject-">setJCOInstance</a></span>(<a href="https://www.jcobridge.com/api-java_2.6.10/org/mases/jcobridge/JCObject.html?is-external=true" title="class or interface in org.mases.jcobridge">JCObject</a>&nbsp;instance)</code>
 <div class="block">Sets the underlying object managed by the bridge.</div>
 </td>
 </tr>
-<tr id="i39" class="rowColor">
+<tr id="i47" class="rowColor">
 <td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#Singleton--">Singleton</a></span>()</code>
 <div class="block">Invokes the .NET member Singleton.</div>
 </td>
 </tr>
-<tr id="i40" class="altColor">
+<tr id="i48" class="altColor">
+<td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#Singleton-java.lang.Class-java.lang.Class-">Singleton</a></span>(java.lang.Class&lt;TService&gt;&nbsp;typeArgumentTService,
+         java.lang.Class&lt;TImplementation&gt;&nbsp;typeArgumentTImplementation)</code>
+<div class="block">Invokes the .NET member Singleton.</div>
+</td>
+</tr>
+<tr id="i49" class="rowColor">
+<td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#Singleton-java.lang.Class-java.lang.Class-system.Func_2-">Singleton</a></span>(java.lang.Class&lt;TService&gt;&nbsp;typeArgumentTService,
+         java.lang.Class&lt;TImplementation&gt;&nbsp;typeArgumentTImplementation,
+         <a href="../../../system/Func_2.html" title="class in system">Func_2</a>&nbsp;implementationFactory)</code>
+<div class="block">Invokes the .NET member Singleton.</div>
+</td>
+</tr>
+<tr id="i50" class="altColor">
 <td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#Singleton-system.Func_2-">Singleton</a></span>(<a href="../../../system/Func_2.html" title="class in system">Func_2</a>&nbsp;implementationFactory)</code>
 <div class="block">Invokes the .NET member Singleton.</div>
 </td>
 </tr>
-<tr id="i41" class="rowColor">
+<tr id="i51" class="rowColor">
 <td class="colFirst"><code>static <a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#Singleton-org.mases.jcobridge.netreflection.NetType-system.Func_2-">Singleton</a></span>(<a href="../../../org/mases/jcobridge/netreflection/NetType.html" title="class in org.mases.jcobridge.netreflection">NetType</a>&nbsp;serviceType,
          <a href="../../../system/Func_2.html" title="class in system">Func_2</a>&lt;<a href="../../../system/IServiceProvider.html" title="interface in system">IServiceProvider</a>,<a href="../../../system/Object.html" title="class in system">Object</a>&gt;&nbsp;implementationFactory)</code>
 <div class="block">Invokes the .NET member Singleton.</div>
 </td>
 </tr>
-<tr id="i42" class="altColor">
+<tr id="i52" class="altColor">
 <td class="colFirst"><code>static <a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#Singleton-org.mases.jcobridge.netreflection.NetType-org.mases.jcobridge.netreflection.NetObject-">Singleton</a></span>(<a href="../../../org/mases/jcobridge/netreflection/NetType.html" title="class in org.mases.jcobridge.netreflection">NetType</a>&nbsp;serviceType,
          <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;implementationInstance)</code>
 <div class="block">Invokes the .NET member Singleton.</div>
 </td>
 </tr>
-<tr id="i43" class="rowColor">
+<tr id="i53" class="rowColor">
 <td class="colFirst"><code>static <a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#Singleton-org.mases.jcobridge.netreflection.NetType-org.mases.jcobridge.netreflection.NetType-">Singleton</a></span>(<a href="../../../org/mases/jcobridge/netreflection/NetType.html" title="class in org.mases.jcobridge.netreflection">NetType</a>&nbsp;service,
          <a href="../../../org/mases/jcobridge/netreflection/NetType.html" title="class in org.mases.jcobridge.netreflection">NetType</a>&nbsp;implementationType)</code>
 <div class="block">Invokes the .NET member Singleton.</div>
 </td>
 </tr>
-<tr id="i44" class="altColor">
+<tr id="i54" class="altColor">
 <td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#Singleton-TService-">Singleton</a></span>(TService&nbsp;implementationInstance)</code>
 <div class="block">Invokes the .NET member Singleton.</div>
 </td>
 </tr>
-<tr id="i45" class="rowColor">
+<tr id="i55" class="rowColor">
 <td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#Transient--">Transient</a></span>()</code>
 <div class="block">Invokes the .NET member Transient.</div>
 </td>
 </tr>
-<tr id="i46" class="altColor">
+<tr id="i56" class="altColor">
+<td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#Transient-java.lang.Class-java.lang.Class-">Transient</a></span>(java.lang.Class&lt;TService&gt;&nbsp;typeArgumentTService,
+         java.lang.Class&lt;TImplementation&gt;&nbsp;typeArgumentTImplementation)</code>
+<div class="block">Invokes the .NET member Transient.</div>
+</td>
+</tr>
+<tr id="i57" class="rowColor">
+<td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
+<td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#Transient-java.lang.Class-java.lang.Class-system.Func_2-">Transient</a></span>(java.lang.Class&lt;TService&gt;&nbsp;typeArgumentTService,
+         java.lang.Class&lt;TImplementation&gt;&nbsp;typeArgumentTImplementation,
+         <a href="../../../system/Func_2.html" title="class in system">Func_2</a>&nbsp;implementationFactory)</code>
+<div class="block">Invokes the .NET member Transient.</div>
+</td>
+</tr>
+<tr id="i58" class="altColor">
 <td class="colFirst"><code>static &lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;<br><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#Transient-system.Func_2-">Transient</a></span>(<a href="../../../system/Func_2.html" title="class in system">Func_2</a>&nbsp;implementationFactory)</code>
 <div class="block">Invokes the .NET member Transient.</div>
 </td>
 </tr>
-<tr id="i47" class="rowColor">
+<tr id="i59" class="rowColor">
 <td class="colFirst"><code>static <a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#Transient-org.mases.jcobridge.netreflection.NetType-system.Func_2-">Transient</a></span>(<a href="../../../org/mases/jcobridge/netreflection/NetType.html" title="class in org.mases.jcobridge.netreflection">NetType</a>&nbsp;service,
          <a href="../../../system/Func_2.html" title="class in system">Func_2</a>&lt;<a href="../../../system/IServiceProvider.html" title="interface in system">IServiceProvider</a>,<a href="../../../system/Object.html" title="class in system">Object</a>&gt;&nbsp;implementationFactory)</code>
 <div class="block">Invokes the .NET member Transient.</div>
 </td>
 </tr>
-<tr id="i48" class="altColor">
+<tr id="i60" class="altColor">
 <td class="colFirst"><code>static <a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html#Transient-org.mases.jcobridge.netreflection.NetType-org.mases.jcobridge.netreflection.NetType-">Transient</a></span>(<a href="../../../org/mases/jcobridge/netreflection/NetType.html" title="class in org.mases.jcobridge.netreflection">NetType</a>&nbsp;service,
          <a href="../../../org/mases/jcobridge/netreflection/NetType.html" title="class in org.mases.jcobridge.netreflection">NetType</a>&nbsp;implementationType)</code>
@@ -1450,6 +1546,80 @@ extends <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" titl
 </dl>
 </li>
 </ul>
+<a name="KeyedScoped-java.lang.Class-java.lang.Class-org.mases.jcobridge.netreflection.NetObject-">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>KeyedScoped</h4>
+<pre>public static&nbsp;&lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;&nbsp;<a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a>&nbsp;KeyedScoped(java.lang.Class&lt;TService&gt;&nbsp;typeArgumentTService,
+                                                                                                                               java.lang.Class&lt;TImplementation&gt;&nbsp;typeArgumentTImplementation,
+                                                                                                                               <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey)
+                                                                                                                        throws java.lang.Throwable,
+                                                                                                                               <a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></pre>
+<div class="block">Invokes the .NET member KeyedScoped.</div>
+<dl>
+<dt><span class="paramLabel">Type Parameters:</span></dt>
+<dd><code>TService</code> - the type of the generic argument TService</dd>
+<dd><code>TImplementation</code> - the type of the generic argument TImplementation</dd>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>typeArgumentTService</code> - the argument of type <code>java.lang.Class&lt;TService&gt;</code></dd>
+<dd><code>typeArgumentTImplementation</code> - the argument of type <code>java.lang.Class&lt;TImplementation&gt;</code></dd>
+<dd><code>serviceKey</code> - the argument of type <code>NetObject</code></dd>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>the value returned by the .NET member</dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
+<dd><code><a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>
+<dt><span class="seeLabel">See Also:</span></dt>
+<dd><a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.ServiceDescriptor.KeyedScoped" target="_top">.NET documentation</a></dd>
+</dl>
+</li>
+</ul>
+<a name="KeyedScoped-java.lang.Class-java.lang.Class-org.mases.jcobridge.netreflection.NetObject-system.Func_3-">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>KeyedScoped</h4>
+<pre>public static&nbsp;&lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;&nbsp;<a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a>&nbsp;KeyedScoped(java.lang.Class&lt;TService&gt;&nbsp;typeArgumentTService,
+                                                                                                                               java.lang.Class&lt;TImplementation&gt;&nbsp;typeArgumentTImplementation,
+                                                                                                                               <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey,
+                                                                                                                               <a href="../../../system/Func_3.html" title="class in system">Func_3</a>&nbsp;implementationFactory)
+                                                                                                                        throws java.lang.Throwable,
+                                                                                                                               <a href="../../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
+                                                                                                                               <a href="../../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a>,
+                                                                                                                               <a href="../../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a>,
+                                                                                                                               <a href="../../../system/NotSupportedException.html" title="class in system">NotSupportedException</a>,
+                                                                                                                               <a href="../../../system/ObjectDisposedException.html" title="class in system">ObjectDisposedException</a>,
+                                                                                                                               <a href="../../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a>,
+                                                                                                                               <a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></pre>
+<div class="block">Invokes the .NET member KeyedScoped.</div>
+<dl>
+<dt><span class="paramLabel">Type Parameters:</span></dt>
+<dd><code>TService</code> - the type of the generic argument TService</dd>
+<dd><code>TImplementation</code> - the type of the generic argument TImplementation</dd>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>typeArgumentTService</code> - the argument of type <code>java.lang.Class&lt;TService&gt;</code></dd>
+<dd><code>typeArgumentTImplementation</code> - the argument of type <code>java.lang.Class&lt;TImplementation&gt;</code></dd>
+<dd><code>serviceKey</code> - the argument of type <code>NetObject</code></dd>
+<dd><code>implementationFactory</code> - the argument of type <code>Func_3</code></dd>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>the value returned by the .NET member</dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
+<dd><code><a href="../../../system/ArgumentException.html" title="class in system">ArgumentException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/NotSupportedException.html" title="class in system">NotSupportedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/ObjectDisposedException.html" title="class in system">ObjectDisposedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>
+<dt><span class="seeLabel">See Also:</span></dt>
+<dd><a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.ServiceDescriptor.KeyedScoped" target="_top">.NET documentation</a></dd>
+</dl>
+</li>
+</ul>
 <a name="KeyedScoped-org.mases.jcobridge.netreflection.NetObject-">
 <!--   -->
 </a>
@@ -1583,6 +1753,80 @@ extends <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" titl
 <dd><code><a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>
 <dt><span class="seeLabel">See Also:</span></dt>
 <dd><a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.ServiceDescriptor.KeyedScoped" target="_top">.NET documentation</a></dd>
+</dl>
+</li>
+</ul>
+<a name="KeyedSingleton-java.lang.Class-java.lang.Class-org.mases.jcobridge.netreflection.NetObject-">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>KeyedSingleton</h4>
+<pre>public static&nbsp;&lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;&nbsp;<a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a>&nbsp;KeyedSingleton(java.lang.Class&lt;TService&gt;&nbsp;typeArgumentTService,
+                                                                                                                                  java.lang.Class&lt;TImplementation&gt;&nbsp;typeArgumentTImplementation,
+                                                                                                                                  <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey)
+                                                                                                                           throws java.lang.Throwable,
+                                                                                                                                  <a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></pre>
+<div class="block">Invokes the .NET member KeyedSingleton.</div>
+<dl>
+<dt><span class="paramLabel">Type Parameters:</span></dt>
+<dd><code>TService</code> - the type of the generic argument TService</dd>
+<dd><code>TImplementation</code> - the type of the generic argument TImplementation</dd>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>typeArgumentTService</code> - the argument of type <code>java.lang.Class&lt;TService&gt;</code></dd>
+<dd><code>typeArgumentTImplementation</code> - the argument of type <code>java.lang.Class&lt;TImplementation&gt;</code></dd>
+<dd><code>serviceKey</code> - the argument of type <code>NetObject</code></dd>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>the value returned by the .NET member</dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
+<dd><code><a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>
+<dt><span class="seeLabel">See Also:</span></dt>
+<dd><a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.ServiceDescriptor.KeyedSingleton" target="_top">.NET documentation</a></dd>
+</dl>
+</li>
+</ul>
+<a name="KeyedSingleton-java.lang.Class-java.lang.Class-org.mases.jcobridge.netreflection.NetObject-system.Func_3-">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>KeyedSingleton</h4>
+<pre>public static&nbsp;&lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;&nbsp;<a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a>&nbsp;KeyedSingleton(java.lang.Class&lt;TService&gt;&nbsp;typeArgumentTService,
+                                                                                                                                  java.lang.Class&lt;TImplementation&gt;&nbsp;typeArgumentTImplementation,
+                                                                                                                                  <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey,
+                                                                                                                                  <a href="../../../system/Func_3.html" title="class in system">Func_3</a>&nbsp;implementationFactory)
+                                                                                                                           throws java.lang.Throwable,
+                                                                                                                                  <a href="../../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
+                                                                                                                                  <a href="../../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a>,
+                                                                                                                                  <a href="../../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a>,
+                                                                                                                                  <a href="../../../system/NotSupportedException.html" title="class in system">NotSupportedException</a>,
+                                                                                                                                  <a href="../../../system/ObjectDisposedException.html" title="class in system">ObjectDisposedException</a>,
+                                                                                                                                  <a href="../../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a>,
+                                                                                                                                  <a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></pre>
+<div class="block">Invokes the .NET member KeyedSingleton.</div>
+<dl>
+<dt><span class="paramLabel">Type Parameters:</span></dt>
+<dd><code>TService</code> - the type of the generic argument TService</dd>
+<dd><code>TImplementation</code> - the type of the generic argument TImplementation</dd>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>typeArgumentTService</code> - the argument of type <code>java.lang.Class&lt;TService&gt;</code></dd>
+<dd><code>typeArgumentTImplementation</code> - the argument of type <code>java.lang.Class&lt;TImplementation&gt;</code></dd>
+<dd><code>serviceKey</code> - the argument of type <code>NetObject</code></dd>
+<dd><code>implementationFactory</code> - the argument of type <code>Func_3</code></dd>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>the value returned by the .NET member</dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
+<dd><code><a href="../../../system/ArgumentException.html" title="class in system">ArgumentException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/NotSupportedException.html" title="class in system">NotSupportedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/ObjectDisposedException.html" title="class in system">ObjectDisposedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>
+<dt><span class="seeLabel">See Also:</span></dt>
+<dd><a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.ServiceDescriptor.KeyedSingleton" target="_top">.NET documentation</a></dd>
 </dl>
 </li>
 </ul>
@@ -1810,6 +2054,80 @@ extends <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" titl
 </dl>
 </li>
 </ul>
+<a name="KeyedTransient-java.lang.Class-java.lang.Class-org.mases.jcobridge.netreflection.NetObject-">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>KeyedTransient</h4>
+<pre>public static&nbsp;&lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;&nbsp;<a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a>&nbsp;KeyedTransient(java.lang.Class&lt;TService&gt;&nbsp;typeArgumentTService,
+                                                                                                                                  java.lang.Class&lt;TImplementation&gt;&nbsp;typeArgumentTImplementation,
+                                                                                                                                  <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey)
+                                                                                                                           throws java.lang.Throwable,
+                                                                                                                                  <a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></pre>
+<div class="block">Invokes the .NET member KeyedTransient.</div>
+<dl>
+<dt><span class="paramLabel">Type Parameters:</span></dt>
+<dd><code>TService</code> - the type of the generic argument TService</dd>
+<dd><code>TImplementation</code> - the type of the generic argument TImplementation</dd>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>typeArgumentTService</code> - the argument of type <code>java.lang.Class&lt;TService&gt;</code></dd>
+<dd><code>typeArgumentTImplementation</code> - the argument of type <code>java.lang.Class&lt;TImplementation&gt;</code></dd>
+<dd><code>serviceKey</code> - the argument of type <code>NetObject</code></dd>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>the value returned by the .NET member</dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
+<dd><code><a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>
+<dt><span class="seeLabel">See Also:</span></dt>
+<dd><a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.ServiceDescriptor.KeyedTransient" target="_top">.NET documentation</a></dd>
+</dl>
+</li>
+</ul>
+<a name="KeyedTransient-java.lang.Class-java.lang.Class-org.mases.jcobridge.netreflection.NetObject-system.Func_3-">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>KeyedTransient</h4>
+<pre>public static&nbsp;&lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;&nbsp;<a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a>&nbsp;KeyedTransient(java.lang.Class&lt;TService&gt;&nbsp;typeArgumentTService,
+                                                                                                                                  java.lang.Class&lt;TImplementation&gt;&nbsp;typeArgumentTImplementation,
+                                                                                                                                  <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" title="class in org.mases.jcobridge.netreflection">NetObject</a>&nbsp;serviceKey,
+                                                                                                                                  <a href="../../../system/Func_3.html" title="class in system">Func_3</a>&nbsp;implementationFactory)
+                                                                                                                           throws java.lang.Throwable,
+                                                                                                                                  <a href="../../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
+                                                                                                                                  <a href="../../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a>,
+                                                                                                                                  <a href="../../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a>,
+                                                                                                                                  <a href="../../../system/NotSupportedException.html" title="class in system">NotSupportedException</a>,
+                                                                                                                                  <a href="../../../system/ObjectDisposedException.html" title="class in system">ObjectDisposedException</a>,
+                                                                                                                                  <a href="../../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a>,
+                                                                                                                                  <a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></pre>
+<div class="block">Invokes the .NET member KeyedTransient.</div>
+<dl>
+<dt><span class="paramLabel">Type Parameters:</span></dt>
+<dd><code>TService</code> - the type of the generic argument TService</dd>
+<dd><code>TImplementation</code> - the type of the generic argument TImplementation</dd>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>typeArgumentTService</code> - the argument of type <code>java.lang.Class&lt;TService&gt;</code></dd>
+<dd><code>typeArgumentTImplementation</code> - the argument of type <code>java.lang.Class&lt;TImplementation&gt;</code></dd>
+<dd><code>serviceKey</code> - the argument of type <code>NetObject</code></dd>
+<dd><code>implementationFactory</code> - the argument of type <code>Func_3</code></dd>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>the value returned by the .NET member</dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
+<dd><code><a href="../../../system/ArgumentException.html" title="class in system">ArgumentException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/NotSupportedException.html" title="class in system">NotSupportedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/ObjectDisposedException.html" title="class in system">ObjectDisposedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>
+<dt><span class="seeLabel">See Also:</span></dt>
+<dd><a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.ServiceDescriptor.KeyedTransient" target="_top">.NET documentation</a></dd>
+</dl>
+</li>
+</ul>
 <a name="KeyedTransient-org.mases.jcobridge.netreflection.NetObject-">
 <!--   -->
 </a>
@@ -1978,6 +2296,76 @@ extends <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" titl
 </dl>
 </li>
 </ul>
+<a name="Scoped-java.lang.Class-java.lang.Class-">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>Scoped</h4>
+<pre>public static&nbsp;&lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;&nbsp;<a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a>&nbsp;Scoped(java.lang.Class&lt;TService&gt;&nbsp;typeArgumentTService,
+                                                                                                                          java.lang.Class&lt;TImplementation&gt;&nbsp;typeArgumentTImplementation)
+                                                                                                                   throws java.lang.Throwable,
+                                                                                                                          <a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></pre>
+<div class="block">Invokes the .NET member Scoped.</div>
+<dl>
+<dt><span class="paramLabel">Type Parameters:</span></dt>
+<dd><code>TService</code> - the type of the generic argument TService</dd>
+<dd><code>TImplementation</code> - the type of the generic argument TImplementation</dd>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>typeArgumentTService</code> - the argument of type <code>java.lang.Class&lt;TService&gt;</code></dd>
+<dd><code>typeArgumentTImplementation</code> - the argument of type <code>java.lang.Class&lt;TImplementation&gt;</code></dd>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>the value returned by the .NET member</dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
+<dd><code><a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>
+<dt><span class="seeLabel">See Also:</span></dt>
+<dd><a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.ServiceDescriptor.Scoped" target="_top">.NET documentation</a></dd>
+</dl>
+</li>
+</ul>
+<a name="Scoped-java.lang.Class-java.lang.Class-system.Func_2-">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>Scoped</h4>
+<pre>public static&nbsp;&lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;&nbsp;<a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a>&nbsp;Scoped(java.lang.Class&lt;TService&gt;&nbsp;typeArgumentTService,
+                                                                                                                          java.lang.Class&lt;TImplementation&gt;&nbsp;typeArgumentTImplementation,
+                                                                                                                          <a href="../../../system/Func_2.html" title="class in system">Func_2</a>&nbsp;implementationFactory)
+                                                                                                                   throws java.lang.Throwable,
+                                                                                                                          <a href="../../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
+                                                                                                                          <a href="../../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a>,
+                                                                                                                          <a href="../../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a>,
+                                                                                                                          <a href="../../../system/NotSupportedException.html" title="class in system">NotSupportedException</a>,
+                                                                                                                          <a href="../../../system/ObjectDisposedException.html" title="class in system">ObjectDisposedException</a>,
+                                                                                                                          <a href="../../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a>,
+                                                                                                                          <a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></pre>
+<div class="block">Invokes the .NET member Scoped.</div>
+<dl>
+<dt><span class="paramLabel">Type Parameters:</span></dt>
+<dd><code>TService</code> - the type of the generic argument TService</dd>
+<dd><code>TImplementation</code> - the type of the generic argument TImplementation</dd>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>typeArgumentTService</code> - the argument of type <code>java.lang.Class&lt;TService&gt;</code></dd>
+<dd><code>typeArgumentTImplementation</code> - the argument of type <code>java.lang.Class&lt;TImplementation&gt;</code></dd>
+<dd><code>implementationFactory</code> - the argument of type <code>Func_2</code></dd>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>the value returned by the .NET member</dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
+<dd><code><a href="../../../system/ArgumentException.html" title="class in system">ArgumentException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/NotSupportedException.html" title="class in system">NotSupportedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/ObjectDisposedException.html" title="class in system">ObjectDisposedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>
+<dt><span class="seeLabel">See Also:</span></dt>
+<dd><a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.ServiceDescriptor.Scoped" target="_top">.NET documentation</a></dd>
+</dl>
+</li>
+</ul>
 <a name="Scoped-system.Func_2-">
 <!--   -->
 </a>
@@ -2113,6 +2501,76 @@ extends <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" titl
 <dd>the value returned by the .NET member</dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
 <dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
+<dd><code><a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>
+<dt><span class="seeLabel">See Also:</span></dt>
+<dd><a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.ServiceDescriptor.Singleton" target="_top">.NET documentation</a></dd>
+</dl>
+</li>
+</ul>
+<a name="Singleton-java.lang.Class-java.lang.Class-">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>Singleton</h4>
+<pre>public static&nbsp;&lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;&nbsp;<a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a>&nbsp;Singleton(java.lang.Class&lt;TService&gt;&nbsp;typeArgumentTService,
+                                                                                                                             java.lang.Class&lt;TImplementation&gt;&nbsp;typeArgumentTImplementation)
+                                                                                                                      throws java.lang.Throwable,
+                                                                                                                             <a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></pre>
+<div class="block">Invokes the .NET member Singleton.</div>
+<dl>
+<dt><span class="paramLabel">Type Parameters:</span></dt>
+<dd><code>TService</code> - the type of the generic argument TService</dd>
+<dd><code>TImplementation</code> - the type of the generic argument TImplementation</dd>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>typeArgumentTService</code> - the argument of type <code>java.lang.Class&lt;TService&gt;</code></dd>
+<dd><code>typeArgumentTImplementation</code> - the argument of type <code>java.lang.Class&lt;TImplementation&gt;</code></dd>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>the value returned by the .NET member</dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
+<dd><code><a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>
+<dt><span class="seeLabel">See Also:</span></dt>
+<dd><a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.ServiceDescriptor.Singleton" target="_top">.NET documentation</a></dd>
+</dl>
+</li>
+</ul>
+<a name="Singleton-java.lang.Class-java.lang.Class-system.Func_2-">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>Singleton</h4>
+<pre>public static&nbsp;&lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;&nbsp;<a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a>&nbsp;Singleton(java.lang.Class&lt;TService&gt;&nbsp;typeArgumentTService,
+                                                                                                                             java.lang.Class&lt;TImplementation&gt;&nbsp;typeArgumentTImplementation,
+                                                                                                                             <a href="../../../system/Func_2.html" title="class in system">Func_2</a>&nbsp;implementationFactory)
+                                                                                                                      throws java.lang.Throwable,
+                                                                                                                             <a href="../../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
+                                                                                                                             <a href="../../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a>,
+                                                                                                                             <a href="../../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a>,
+                                                                                                                             <a href="../../../system/NotSupportedException.html" title="class in system">NotSupportedException</a>,
+                                                                                                                             <a href="../../../system/ObjectDisposedException.html" title="class in system">ObjectDisposedException</a>,
+                                                                                                                             <a href="../../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a>,
+                                                                                                                             <a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></pre>
+<div class="block">Invokes the .NET member Singleton.</div>
+<dl>
+<dt><span class="paramLabel">Type Parameters:</span></dt>
+<dd><code>TService</code> - the type of the generic argument TService</dd>
+<dd><code>TImplementation</code> - the type of the generic argument TImplementation</dd>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>typeArgumentTService</code> - the argument of type <code>java.lang.Class&lt;TService&gt;</code></dd>
+<dd><code>typeArgumentTImplementation</code> - the argument of type <code>java.lang.Class&lt;TImplementation&gt;</code></dd>
+<dd><code>implementationFactory</code> - the argument of type <code>Func_2</code></dd>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>the value returned by the .NET member</dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
+<dd><code><a href="../../../system/ArgumentException.html" title="class in system">ArgumentException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/NotSupportedException.html" title="class in system">NotSupportedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/ObjectDisposedException.html" title="class in system">ObjectDisposedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a></code> - if the .NET member raises it</dd>
 <dd><code><a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>
 <dt><span class="seeLabel">See Also:</span></dt>
 <dd><a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.ServiceDescriptor.Singleton" target="_top">.NET documentation</a></dd>
@@ -2325,6 +2783,76 @@ extends <a href="../../../org/mases/jcobridge/netreflection/NetObject.html" titl
 <dd>the value returned by the .NET member</dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
 <dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
+<dd><code><a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>
+<dt><span class="seeLabel">See Also:</span></dt>
+<dd><a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.ServiceDescriptor.Transient" target="_top">.NET documentation</a></dd>
+</dl>
+</li>
+</ul>
+<a name="Transient-java.lang.Class-java.lang.Class-">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>Transient</h4>
+<pre>public static&nbsp;&lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;&nbsp;<a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a>&nbsp;Transient(java.lang.Class&lt;TService&gt;&nbsp;typeArgumentTService,
+                                                                                                                             java.lang.Class&lt;TImplementation&gt;&nbsp;typeArgumentTImplementation)
+                                                                                                                      throws java.lang.Throwable,
+                                                                                                                             <a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></pre>
+<div class="block">Invokes the .NET member Transient.</div>
+<dl>
+<dt><span class="paramLabel">Type Parameters:</span></dt>
+<dd><code>TService</code> - the type of the generic argument TService</dd>
+<dd><code>TImplementation</code> - the type of the generic argument TImplementation</dd>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>typeArgumentTService</code> - the argument of type <code>java.lang.Class&lt;TService&gt;</code></dd>
+<dd><code>typeArgumentTImplementation</code> - the argument of type <code>java.lang.Class&lt;TImplementation&gt;</code></dd>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>the value returned by the .NET member</dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
+<dd><code><a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>
+<dt><span class="seeLabel">See Also:</span></dt>
+<dd><a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.ServiceDescriptor.Transient" target="_top">.NET documentation</a></dd>
+</dl>
+</li>
+</ul>
+<a name="Transient-java.lang.Class-java.lang.Class-system.Func_2-">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>Transient</h4>
+<pre>public static&nbsp;&lt;TService extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>,TImplementation extends <a href="../../../org/mases/jcobridge/netreflection/IJCOBridgeReflected.html" title="interface in org.mases.jcobridge.netreflection">IJCOBridgeReflected</a>&gt;&nbsp;<a href="../../../microsoft/extensions/dependencyinjection/ServiceDescriptor.html" title="class in microsoft.extensions.dependencyinjection">ServiceDescriptor</a>&nbsp;Transient(java.lang.Class&lt;TService&gt;&nbsp;typeArgumentTService,
+                                                                                                                             java.lang.Class&lt;TImplementation&gt;&nbsp;typeArgumentTImplementation,
+                                                                                                                             <a href="../../../system/Func_2.html" title="class in system">Func_2</a>&nbsp;implementationFactory)
+                                                                                                                      throws java.lang.Throwable,
+                                                                                                                             <a href="../../../system/ArgumentException.html" title="class in system">ArgumentException</a>,
+                                                                                                                             <a href="../../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a>,
+                                                                                                                             <a href="../../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a>,
+                                                                                                                             <a href="../../../system/NotSupportedException.html" title="class in system">NotSupportedException</a>,
+                                                                                                                             <a href="../../../system/ObjectDisposedException.html" title="class in system">ObjectDisposedException</a>,
+                                                                                                                             <a href="../../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a>,
+                                                                                                                             <a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></pre>
+<div class="block">Invokes the .NET member Transient.</div>
+<dl>
+<dt><span class="paramLabel">Type Parameters:</span></dt>
+<dd><code>TService</code> - the type of the generic argument TService</dd>
+<dd><code>TImplementation</code> - the type of the generic argument TImplementation</dd>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>typeArgumentTService</code> - the argument of type <code>java.lang.Class&lt;TService&gt;</code></dd>
+<dd><code>typeArgumentTImplementation</code> - the argument of type <code>java.lang.Class&lt;TImplementation&gt;</code></dd>
+<dd><code>implementationFactory</code> - the argument of type <code>Func_2</code></dd>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>the value returned by the .NET member</dd>
+<dt><span class="throwsLabel">Throws:</span></dt>
+<dd><code>java.lang.Throwable</code> - if the call fails in the bridge or in the CLR</dd>
+<dd><code><a href="../../../system/ArgumentException.html" title="class in system">ArgumentException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/ArgumentOutOfRangeException.html" title="class in system">ArgumentOutOfRangeException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/PlatformNotSupportedException.html" title="class in system">PlatformNotSupportedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/NotSupportedException.html" title="class in system">NotSupportedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/ObjectDisposedException.html" title="class in system">ObjectDisposedException</a></code> - if the .NET member raises it</dd>
+<dd><code><a href="../../../system/InvalidOperationException.html" title="class in system">InvalidOperationException</a></code> - if the .NET member raises it</dd>
 <dd><code><a href="../../../system/ArgumentNullException.html" title="class in system">ArgumentNullException</a></code> - if the .NET member raises it</dd>
 <dt><span class="seeLabel">See Also:</span></dt>
 <dd><a href="https://learn.microsoft.com/dotnet/api/Microsoft.Extensions.DependencyInjection.ServiceDescriptor.Transient" target="_top">.NET documentation</a></dd>
